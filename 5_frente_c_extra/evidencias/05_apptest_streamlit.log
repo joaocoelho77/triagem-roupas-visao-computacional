@@ -1,0 +1,24 @@
+$ cd ExecucaoTotal/frente_c
+$ nice -n 19 ../.venv/bin/python evidencias/apptest_tela.py
+2026-10-30 13:50:04.923 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+[1] render da grade (RF9)
+  ok  sem excecao ao renderizar
+  ok  titulo presente: ['Frente C — tela de embalagem e rastreabilidade']
+  ok  grade do rol 9001: ['Grade de entrada — rol 9001 · 3 peça(s)', 'RF10 — conferência peça a peça', 'Anotação do conjunto próprio']
+  ok  4 checkboxes (3 pecas + operacao degradada): 4
+[2] conferencia OK -> liberado (RF10)
+  ok  sem excecao ao registrar
+  ok  mensagem de liberado: ['Fechamento liberado — conferência sem divergência.']
+  ok  nenhum erro: []
+[3] falta a peca 9001-P02 -> BLOQUEADO (RF11)
+  ok  sem excecao ao registrar
+  ok  bloqueio na tela: ['FECHAMENTO BLOQUEADO (RF11) — divergência registrada como evento novo.']
+
+RESULTADO: tela Streamlit renderiza, libera e bloqueia (dados de exemplo).
+EXIT=0
+
+# a tela regravou saidas/rol_9001_embalagem.json (caso bloqueado por peca faltando);
+# conferindo de novo no validador do professor:
+$ ( cd ../../Projeto_CFTV_Lavanderia && ./.venv/bin/python kit/validar.py ../ExecucaoTotal/frente_c/saidas/rol_9001_embalagem.json )
+OK — ../ExecucaoTotal/frente_c/saidas/rol_9001_embalagem.json é válido contra o contrato 1.0.0: 3 peças, 1 avarias, 15 eventos encadeados, hash do documento confere.
+EXIT_VALIDAR_FINAL=0

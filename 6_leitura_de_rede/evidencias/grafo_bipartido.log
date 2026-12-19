@@ -1,0 +1,46 @@
+==============================================================================
+CRITÉRIO 7 — CONFERÊNCIA COMO GRAFO BIPARTIDO (emparelhamento)
+dados simulados — rol 1001 (fictício), sem dado de cliente
+semente=42  tolerância de medida=1.5 mm  peças na entrada=12
+==============================================================================
+
+CASO (a) sem divergência  —  o rol fecha: toda peça triada foi conferida e é a mesma peça
+  vértices: 12 entrada × 12 saída   arestas 'mesma peça': 12
+  emparelhamento máximo (maximum_matching): 12
+  emparelhamento máximo (hopcroft_karp_matching): 12  [concordam: sim]
+  fecha o rol (emparelhamento perfeito)? SIM
+  divergências (RF11): nenhuma
+
+CASO (b) 1 peça faltando  —  a peça E-07 foi triada mas não chegou à embalagem
+  vértices: 12 entrada × 11 saída   arestas 'mesma peça': 11
+  emparelhamento máximo (maximum_matching): 11
+  emparelhamento máximo (hopcroft_karp_matching): 11  [concordam: sim]
+  fecha o rol (emparelhamento perfeito)? NÃO
+  divergências (RF11): 1
+    - faltando  entrada=E-07  saída=—      peça triada na entrada e ausente na conferência da embalagem
+
+CASO (c) 1 peça a mais  —  apareceu na embalagem uma peça que não foi triada
+  vértices: 12 entrada × 13 saída   arestas 'mesma peça': 12
+  emparelhamento máximo (maximum_matching): 12
+  emparelhamento máximo (hopcroft_karp_matching): 12  [concordam: sim]
+  fecha o rol (emparelhamento perfeito)? NÃO
+  divergências (RF11): 1
+    - a_mais    entrada=—     saída=S-13   peça conferida na embalagem que não foi triada na entrada
+
+CASO (d) 1 peça trocada  —  a etiqueta 1001-05 confere, mas o item é outra peça (tipo/material/medida não batem)
+  vértices: 12 entrada × 12 saída   arestas 'mesma peça': 11
+  emparelhamento máximo (maximum_matching): 11
+  emparelhamento máximo (hopcroft_karp_matching): 11  [concordam: sim]
+  fecha o rol (emparelhamento perfeito)? NÃO
+  divergências (RF11): 1
+    - trocada   entrada=E-05  saída=S-05   a etiqueta confere, mas o item não é a mesma peça (camisa/algodao ≠ toalha/linho)
+
+------------------------------------------------------------------------------
+Leitura: o caso (d) é o argumento da disciplina. A contagem fecharia
+12 = 12 e o rol 'estaria certo'; o emparelhamento mostra 11 pares e
+aponta a peça trocada. Contar não prova identidade.
+Nenhuma meta é declarada atingida: são dados SIMULADOS.
+
+autoverificação: OK (tamanhos e fechamento batem com o esperado)
+figura gravada: CFTV_Lavanderia_entrega_final/6_leitura_de_rede/figuras/fig_emparelhamento_divergencia.png
+resultado gravado: CFTV_Lavanderia_entrega_final/6_leitura_de_rede/resultados/grafo_bipartido.json

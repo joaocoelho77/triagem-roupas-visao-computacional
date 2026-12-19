@@ -1,0 +1,1 @@
+{"id": 1, "timestamp": "2018-01-09 13:07:17", "cloth_type": "shirt", "location_id": 1, "nb_frames": 339, "folding_method": "a", "demonstration_id": 0, "nb_folds": {"0": 0, "169": 1, "220": 2, "262": 3, "305": 4}, "subtask_changes": {"0": "isolated_grasping", "11": "unfolding", "135": "folding", "303": "flattening", "313": "stacking"}, "quality": "Follows instructions"}

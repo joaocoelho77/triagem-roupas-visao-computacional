@@ -1,0 +1,49 @@
+# Dependencias do modulo de triagem — Projeto Extensionista (CFTV da lavanderia)
+# PUC-SP 2026.2 — equipe Bia, Maria, Gih, Joao
+#
+# Instale com:
+#     python3 -m venv ~/venvs/lavanderia
+#     ~/venvs/lavanderia/bin/pip install -r requirements.txt
+#
+# Neste container (sem tela) o venv ja esta pronto em .venv/ — use:
+#     source ativar.sh
+# Ele cuida de tres coisas que faltam na maquina:
+#   1. libGL/libEGL/libX11, extraidas em .libs_gl/ (entram pelo LD_LIBRARY_PATH);
+#   2. MPLCONFIGDIR, porque ~/.config nao e gravavel;
+#   3. PYTHONPATH=src, para o `python -m triagem` funcionar de qualquer pasta.
+# Em macOS/Windows com tela, nada disso e necessario.
+
+# --- visao computacional (com o modulo aruco) ---
+# A 4.10 aceita numpy 1.x. Com numpy 2.x, use >=4.11.
+# Combinacao VERIFICADA em 30/10/2026, com a suite testes/teste_frente_a.py passando 7/7:
+#     opencv-contrib-python 5.0.0.93 | numpy 2.2.6 | mediapipe 1.2.0
+opencv-contrib-python>=4.11
+numpy>=1.26,<2.3
+
+# --- contrato e validacao ---
+jsonschema>=4.20
+rfc3339-validator
+
+# --- relatorio e figuras ---
+matplotlib>=3.8
+networkx>=3.2          # criterio 7: grafo bipartido da conferencia e grafo temporal
+
+# --- gerar o gabarito em PDF (ja vem gerado no kit) ---
+reportlab>=4.0
+
+# --- executar o notebook de medidas do kit ---
+nbformat
+nbconvert
+ipykernel
+
+# --- RF2: ponta do indicador (21 pontos da mao) ---
+# Frente A decidida em 30/10/2026: e obrigatoria, nao opcional.
+# ATENCAO: a partir do MediaPipe 1.x a API antiga mp.solutions.hands foi REMOVIDA.
+# O gesto.py usa a Tasks API e exige o modelo:
+#     curl -L -o modelos/hand_landmarker.task \
+#       https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task
+mediapipe
+
+# --- RF4: OCR de composicao e marca (campos com confianca; podem faltar) ---
+# pytesseract          # exige o binario tesseract instalado no sistema
+# easyocr

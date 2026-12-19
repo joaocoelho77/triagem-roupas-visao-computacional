@@ -1,0 +1,4627 @@
+{
+  "versao_contrato": "1.0.0",
+  "rol": {
+    "codigo": "2010",
+    "data_entrada": "2026-11-25",
+    "data_entrega_prevista": null
+  },
+  "fonte": {
+    "origem": "base_publica",
+    "video_cenital": {
+      "arquivo": "conjunto_publico/rol_2010/cenital.mp4",
+      "sha256": "f9384c4d628687fa1b04d7a014a56cc25b10e452e038ea42cf3a6565d68007ee",
+      "fps": 10.0,
+      "largura_px": 1280,
+      "altura_px": 720,
+      "inicio_servidor": null
+    },
+    "video_etiqueta": null
+  },
+  "operadores": {
+    "triagem": {
+      "operador": "OP-01",
+      "inicio": "2026-11-25T17:52:08-03:00",
+      "fim": "2026-11-25T17:53:02-03:00"
+    },
+    "embalagem": null
+  },
+  "contagem": {
+    "pecas_detectadas": 60,
+    "pecas_confirmadas": 3,
+    "contagem_declarada": 5,
+    "divergencia": true,
+    "alertas": [
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 2.4,
+        "id_peca": null,
+        "detalhe": "novo rastro #2 entrou na analise enquanto #1 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 3.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #3 entrou na analise enquanto #2 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 4.2,
+        "id_peca": null,
+        "detalhe": "novo rastro #4 entrou na analise enquanto #3 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 4.5,
+        "id_peca": null,
+        "detalhe": "novo rastro #6 entrou na analise enquanto #4 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 4.7,
+        "id_peca": null,
+        "detalhe": "novo rastro #7 entrou na analise enquanto #6 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 5.7,
+        "id_peca": null,
+        "detalhe": "novo rastro #8 entrou na analise enquanto #7 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 5.8,
+        "id_peca": null,
+        "detalhe": "novo rastro #9 entrou na analise enquanto #8 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 5.9,
+        "id_peca": null,
+        "detalhe": "novo rastro #10 entrou na analise enquanto #9 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 8.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #11 entrou na analise enquanto #10 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 13.2,
+        "id_peca": null,
+        "detalhe": "novo rastro #12 entrou na analise enquanto #11 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 14.1,
+        "id_peca": null,
+        "detalhe": "novo rastro #13 entrou na analise enquanto #12 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 15.6,
+        "id_peca": null,
+        "detalhe": "novo rastro #14 entrou na analise enquanto #13 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 17.1,
+        "id_peca": null,
+        "detalhe": "novo rastro #15 entrou na analise enquanto #14 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 19.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #16 entrou na analise enquanto #15 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 22.5,
+        "id_peca": null,
+        "detalhe": "novo rastro #17 entrou na analise enquanto #16 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 24.0,
+        "id_peca": null,
+        "detalhe": "novo rastro #18 entrou na analise enquanto #17 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 29.7,
+        "id_peca": null,
+        "detalhe": "novo rastro #19 entrou na analise enquanto #18 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 33.6,
+        "id_peca": null,
+        "detalhe": "novo rastro #20 entrou na analise enquanto #19 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 37.1,
+        "id_peca": null,
+        "detalhe": "novo rastro #22 entrou na analise enquanto #20 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 37.4,
+        "id_peca": null,
+        "detalhe": "novo rastro #23 entrou na analise enquanto #22 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 39.5,
+        "id_peca": null,
+        "detalhe": "novo rastro #24 entrou na analise enquanto #23 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 40.0,
+        "id_peca": null,
+        "detalhe": "novo rastro #25 entrou na analise enquanto #24 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 40.8,
+        "id_peca": null,
+        "detalhe": "novo rastro #26 entrou na analise enquanto #25 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 41.8,
+        "id_peca": null,
+        "detalhe": "novo rastro #27 entrou na analise enquanto #26 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 42.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #28 entrou na analise enquanto #27 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 43.7,
+        "id_peca": null,
+        "detalhe": "novo rastro #29 entrou na analise enquanto #28 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 47.2,
+        "id_peca": null,
+        "detalhe": "novo rastro #30 entrou na analise enquanto #29 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 48.7,
+        "id_peca": null,
+        "detalhe": "novo rastro #31 entrou na analise enquanto #30 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 50.4,
+        "id_peca": null,
+        "detalhe": "novo rastro #32 entrou na analise enquanto #31 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 50.6,
+        "id_peca": null,
+        "detalhe": "novo rastro #33 entrou na analise enquanto #32 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 53.8,
+        "id_peca": null,
+        "detalhe": "novo rastro #34 entrou na analise enquanto #33 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 54.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #35 entrou na analise enquanto #34 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 63.2,
+        "id_peca": null,
+        "detalhe": "novo rastro #36 entrou na analise enquanto #35 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 64.6,
+        "id_peca": null,
+        "detalhe": "novo rastro #37 entrou na analise enquanto #36 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 66.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #38 entrou na analise enquanto #37 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 66.5,
+        "id_peca": null,
+        "detalhe": "novo rastro #39 entrou na analise enquanto #38 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 67.9,
+        "id_peca": null,
+        "detalhe": "novo rastro #40 entrou na analise enquanto #39 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 68.2,
+        "id_peca": null,
+        "detalhe": "novo rastro #42 entrou na analise enquanto #41 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 69.1,
+        "id_peca": null,
+        "detalhe": "novo rastro #45 entrou na analise enquanto #42 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 72.0,
+        "id_peca": null,
+        "detalhe": "novo rastro #49 entrou na analise enquanto #45 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 74.1,
+        "id_peca": null,
+        "detalhe": "novo rastro #54 entrou na analise enquanto #49 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 74.9,
+        "id_peca": null,
+        "detalhe": "novo rastro #56 entrou na analise enquanto #54 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 75.0,
+        "id_peca": null,
+        "detalhe": "novo rastro #58 entrou na analise enquanto #56 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 76.0,
+        "id_peca": null,
+        "detalhe": "novo rastro #61 entrou na analise enquanto #58 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 78.8,
+        "id_peca": null,
+        "detalhe": "novo rastro #62 entrou na analise enquanto #61 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 79.9,
+        "id_peca": null,
+        "detalhe": "novo rastro #65 entrou na analise enquanto #62 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 81.9,
+        "id_peca": null,
+        "detalhe": "novo rastro #68 entrou na analise enquanto #65 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 84.4,
+        "id_peca": null,
+        "detalhe": "novo rastro #69 entrou na analise enquanto #68 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 89.4,
+        "id_peca": null,
+        "detalhe": "novo rastro #73 entrou na analise enquanto #69 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 92.5,
+        "id_peca": null,
+        "detalhe": "novo rastro #74 entrou na analise enquanto #73 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 95.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #77 entrou na analise enquanto #74 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 95.6,
+        "id_peca": null,
+        "detalhe": "novo rastro #78 entrou na analise enquanto #77 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 95.7,
+        "id_peca": null,
+        "detalhe": "novo rastro #79 entrou na analise enquanto #78 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 109.3,
+        "id_peca": null,
+        "detalhe": "novo rastro #83 entrou na analise enquanto #79 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 110.5,
+        "id_peca": null,
+        "detalhe": "novo rastro #85 entrou na analise enquanto #83 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 110.7,
+        "id_peca": null,
+        "detalhe": "novo rastro #86 entrou na analise enquanto #85 ainda nao confirmava"
+      },
+      {
+        "tipo": "nova_peca_antes_da_confirmacao",
+        "t_s": 115.8,
+        "id_peca": null,
+        "detalhe": "novo rastro #92 entrou na analise enquanto #87 ainda nao confirmava"
+      },
+      {
+        "tipo": "divergencia_contagem",
+        "t_s": 115.8,
+        "id_peca": null,
+        "detalhe": "rol declara 5; 3 confirmadas"
+      }
+    ]
+  },
+  "pecas": [
+    {
+      "id_peca": "2010-P01",
+      "sequencia": 1,
+      "t_entrada_analise_s": 0.6,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P01_foto.jpg",
+        "sha256": "bd3f6c2451546d6856dea2df955648f4b4a74de514508a342fe8de619dbf3b5a",
+        "quadro": 6,
+        "t_s": 0.6,
+        "nitidez": 199.9
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [
+        {
+          "id_avaria": "2010-P01-A1",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 4.3,
+            "t_fim_s": 6.8,
+            "confianca": 0.618,
+            "raio_px": 70.9
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A1.jpg",
+            "sha256": "dad3b32a67d46fffeadde2997106d549ad71c378a66a8dafc0fec4ec9825e6ed",
+            "quadro": 63,
+            "t_s": 6.3,
+            "nitidez": 387.6
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A2",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 7.1,
+            "t_fim_s": 10.3,
+            "confianca": 0.595,
+            "raio_px": 147.0
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A2.jpg",
+            "sha256": "94c7f72620b82e470587e1d6aed823c564d3e49df7d21c4dcfdf37ac4235f078",
+            "quadro": 71,
+            "t_s": 7.1,
+            "nitidez": 378.4
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A3",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 11.6,
+            "t_fim_s": 14.0,
+            "confianca": 0.704,
+            "raio_px": 46.3
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A3.jpg",
+            "sha256": "42912230a594766cdd7126878fcc90bd9cc56e1d23528fbf78e31d812d21b3cf",
+            "quadro": 133,
+            "t_s": 13.3,
+            "nitidez": 276.1
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A4",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 14.0,
+            "t_fim_s": 16.5,
+            "confianca": 0.857,
+            "raio_px": 73.4
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A4.jpg",
+            "sha256": "080bd636e484ed4cc215f57825e8a3cb3452b4416cc6b50cc26ea4082fa1efbb",
+            "quadro": 153,
+            "t_s": 15.3,
+            "nitidez": 281.9
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A5",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 16.5,
+            "t_fim_s": 18.4,
+            "confianca": 0.852,
+            "raio_px": 21.4
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A5.jpg",
+            "sha256": "a80f60a58895c150a9af380c5a845977ad6afeb0fa011ffa655f4f9a59b08b15",
+            "quadro": 173,
+            "t_s": 17.3,
+            "nitidez": 293.0
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A6",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 23.9,
+            "t_fim_s": 24.7,
+            "confianca": 0.685,
+            "raio_px": 15.2
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A6.jpg",
+            "sha256": "dcac12b3adb2fb041ff3a96cbab072c77c7461ca79613dad88fe6b27c9f65bc1",
+            "quadro": 242,
+            "t_s": 24.2,
+            "nitidez": 246.6
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A7",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 28.2,
+            "t_fim_s": 29.0,
+            "confianca": 0.822,
+            "raio_px": 27.0
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A7.jpg",
+            "sha256": "11ce41031c19c8eb477d5e0330270a346defae75cfca65c4a9f0d9a2351010a1",
+            "quadro": 282,
+            "t_s": 28.2,
+            "nitidez": 250.8
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A8",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 30.7,
+            "t_fim_s": 33.0,
+            "confianca": 0.592,
+            "raio_px": 96.4
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A8.jpg",
+            "sha256": "40d5e25f697b187465c410b37b26a4ea5ff87e4e395247ae1287f1f54026bc64",
+            "quadro": 318,
+            "t_s": 31.8,
+            "nitidez": 249.2
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A9",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 33.7,
+            "t_fim_s": 36.7,
+            "confianca": 0.785,
+            "raio_px": 44.5
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A9.jpg",
+            "sha256": "2a0037cf6eb83c3b0df37171fee4f429dc4dbc474c94cd0fd27f0e3f8f7c1652",
+            "quadro": 367,
+            "t_s": 36.7,
+            "nitidez": 283.2
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A10",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 36.7,
+            "t_fim_s": 37.9,
+            "confianca": 0.867,
+            "raio_px": 28.6
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A10.jpg",
+            "sha256": "2a0037cf6eb83c3b0df37171fee4f429dc4dbc474c94cd0fd27f0e3f8f7c1652",
+            "quadro": 367,
+            "t_s": 36.7,
+            "nitidez": 283.2
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A11",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 42.4,
+            "t_fim_s": 44.1,
+            "confianca": 0.831,
+            "raio_px": 20.9
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A11.jpg",
+            "sha256": "193b856566b53194c79ae0d251faf9814b13075c4c05ed746eb16a693aea955b",
+            "quadro": 438,
+            "t_s": 43.8,
+            "nitidez": 402.5
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A12",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 47.5,
+            "t_fim_s": 49.2,
+            "confianca": 0.596,
+            "raio_px": 31.8
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A12.jpg",
+            "sha256": "01d1dac5cfbc369b41d71e1b31732e4a898b963614e0e001022a37889f4c9054",
+            "quadro": 476,
+            "t_s": 47.6,
+            "nitidez": 327.7
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A13",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 49.4,
+            "t_fim_s": 52.4,
+            "confianca": 0.725,
+            "raio_px": 62.0
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A13.jpg",
+            "sha256": "6a2713722fe95de3651f1f3183222c9dae5604cad0bf97deb99e1d92d73041db",
+            "quadro": 512,
+            "t_s": 51.2,
+            "nitidez": 335.8
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A14",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 52.4,
+            "t_fim_s": 54.3,
+            "confianca": 0.669,
+            "raio_px": 20.8
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A14.jpg",
+            "sha256": "5d7d6eb6a99aa3ca236193ae1204214ee88504396394b85d812d12369d4ce7d6",
+            "quadro": 543,
+            "t_s": 54.3,
+            "nitidez": 322.6
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A15",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 57.4,
+            "t_fim_s": 60.2,
+            "confianca": 0.818,
+            "raio_px": 51.3
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A15.jpg",
+            "sha256": "08c587438dd4d00e29d5457a844ad523cbe46e3e32c5d3014844ce5c95c96684",
+            "quadro": 578,
+            "t_s": 57.8,
+            "nitidez": 294.7
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A16",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 63.1,
+            "t_fim_s": 64.1,
+            "confianca": 0.726,
+            "raio_px": 29.1
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A16.jpg",
+            "sha256": "7913e7b6c0d7e02265b12857859a55de9a8d7a2be76b90ede4cd7a755105e1f7",
+            "quadro": 636,
+            "t_s": 63.6,
+            "nitidez": 278.3
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A17",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 82.6,
+            "t_fim_s": 84.1,
+            "confianca": 0.77,
+            "raio_px": 24.1
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A17.jpg",
+            "sha256": "8a84d329c193d2c9a07ff7281d28caa4b408ca61114aaed121628b76669c18bc",
+            "quadro": 839,
+            "t_s": 83.9,
+            "nitidez": 474.5
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A18",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 111.3,
+            "t_fim_s": 112.8,
+            "confianca": 0.84,
+            "raio_px": 28.3
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A18.jpg",
+            "sha256": "79b3ca30dea431c60f8850ac9742c100fd640c45b2a3691660c3e7500757d2a1",
+            "quadro": 1127,
+            "t_s": 112.7,
+            "nitidez": 457.1
+          },
+          "medida": null
+        },
+        {
+          "id_avaria": "2010-P01-A19",
+          "tipo": "outro",
+          "gesto": {
+            "t_inicio_s": 113.2,
+            "t_fim_s": 114.6,
+            "confianca": 0.706,
+            "raio_px": 126.1
+          },
+          "foto": {
+            "arquivo": "rol_2010/P01-A19.jpg",
+            "sha256": "a51595e42b3b9e0f8b00cbe4793169c3842988e4471155acc113a6482155507c",
+            "quadro": 1139,
+            "t_s": 113.9,
+            "nitidez": 1048.1
+          },
+          "medida": null
+        }
+      ],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P02",
+      "sequencia": 2,
+      "t_entrada_analise_s": 2.4,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P02_foto.jpg",
+        "sha256": "d3bc37e96a267d2d01b9504a60420693fc6a5428cdc9b31c97898ea8e0149424",
+        "quadro": 24,
+        "t_s": 2.4,
+        "nitidez": 270.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P03",
+      "sequencia": 3,
+      "t_entrada_analise_s": 3.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P03_foto.jpg",
+        "sha256": "9bfad47ae6d7ba4461527c80f274f1878edf14171a2ea952df4d7868eec5a339",
+        "quadro": 33,
+        "t_s": 3.3,
+        "nitidez": 243.6
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P04",
+      "sequencia": 4,
+      "t_entrada_analise_s": 4.2,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P04_foto.jpg",
+        "sha256": "9f7bff62ee8d0c0930bd713e84f5e5b8d49a59b8021c37fed6b78d997535eedd",
+        "quadro": 42,
+        "t_s": 4.2,
+        "nitidez": 267.3
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P05",
+      "sequencia": 5,
+      "t_entrada_analise_s": 4.5,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P05_foto.jpg",
+        "sha256": "67159d33266b211c55ccf7d6535c0b78c0ce3b226794a2a3e33edede84b5f460",
+        "quadro": 45,
+        "t_s": 4.5,
+        "nitidez": 233.7
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P06",
+      "sequencia": 6,
+      "t_entrada_analise_s": 4.7,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P06_foto.jpg",
+        "sha256": "6916c796ee6a79774ca3fd6083e8c578031f51df3ac7cdc26c067d5a3908ca34",
+        "quadro": 47,
+        "t_s": 4.7,
+        "nitidez": 238.4
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P07",
+      "sequencia": 7,
+      "t_entrada_analise_s": 5.7,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P07_foto.jpg",
+        "sha256": "9950ef5e29f47386d5ac32e0c6d40a4c787d6fe1d9300ab324a40d8f76c42724",
+        "quadro": 57,
+        "t_s": 5.7,
+        "nitidez": 300.7
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P08",
+      "sequencia": 8,
+      "t_entrada_analise_s": 5.8,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P08_foto.jpg",
+        "sha256": "5e2238cb4431f5f6bc462e09913ec80f038622a0ccb32e573945bb74281b2baf",
+        "quadro": 58,
+        "t_s": 5.8,
+        "nitidez": 304.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P09",
+      "sequencia": 9,
+      "t_entrada_analise_s": 5.9,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P09_foto.jpg",
+        "sha256": "a3a63d4bf23b984786a81737b0b705082392ac67f99c608494298acfb66a8d88",
+        "quadro": 59,
+        "t_s": 5.9,
+        "nitidez": 318.1
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P10",
+      "sequencia": 10,
+      "t_entrada_analise_s": 8.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P10_foto.jpg",
+        "sha256": "e0fdb66f445f33adce7337f847114d237ba7922f3a7400e2393640e5f32728c4",
+        "quadro": 83,
+        "t_s": 8.3,
+        "nitidez": 352.5
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P11",
+      "sequencia": 11,
+      "t_entrada_analise_s": 13.2,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P11_foto.jpg",
+        "sha256": "2ac3226d64841054123a0623262581f561d39177e39eaf461af7224af14f5847",
+        "quadro": 132,
+        "t_s": 13.2,
+        "nitidez": 254.9
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P12",
+      "sequencia": 12,
+      "t_entrada_analise_s": 14.1,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P12_foto.jpg",
+        "sha256": "51fa25fa4f0a668b8eeed26bc35d15e33cf93b5cea2f860503d6683ff833bd93",
+        "quadro": 141,
+        "t_s": 14.1,
+        "nitidez": 258.1
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P13",
+      "sequencia": 13,
+      "t_entrada_analise_s": 15.6,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P13_foto.jpg",
+        "sha256": "424a76ceb5d83fef751485e5cb53f270b51e4172bfd058eb802508d613c8440b",
+        "quadro": 156,
+        "t_s": 15.6,
+        "nitidez": 261.1
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P14",
+      "sequencia": 14,
+      "t_entrada_analise_s": 17.1,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P14_foto.jpg",
+        "sha256": "8267cfc53a537326e683cf9a84cb0ee22469d17a6752e3fa681c1d586ea97f71",
+        "quadro": 171,
+        "t_s": 17.1,
+        "nitidez": 279.5
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P15",
+      "sequencia": 15,
+      "t_entrada_analise_s": 19.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P15_foto.jpg",
+        "sha256": "a25444644ac8e8eda76936fd8f16b0ee4aae5e699d88ebee97c52da3a76951b9",
+        "quadro": 193,
+        "t_s": 19.3,
+        "nitidez": 251.9
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P16",
+      "sequencia": 16,
+      "t_entrada_analise_s": 22.5,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P16_foto.jpg",
+        "sha256": "3d893632ab0e24077bb162d43012d01985e582bc5eb9d770cbe2b38fdc8718d5",
+        "quadro": 225,
+        "t_s": 22.5,
+        "nitidez": 254.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P17",
+      "sequencia": 17,
+      "t_entrada_analise_s": 24.0,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P17_foto.jpg",
+        "sha256": "ca858d42d1ce53afe057595c658d529569a5735cb57403f07e4fb567a1b30a4b",
+        "quadro": 240,
+        "t_s": 24.0,
+        "nitidez": 233.9
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P18",
+      "sequencia": 18,
+      "t_entrada_analise_s": 29.7,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P18_foto.jpg",
+        "sha256": "78b07148ea56ba39c379c00e326d24ef7c33585744677e22efc18bfd70c94311",
+        "quadro": 297,
+        "t_s": 29.7,
+        "nitidez": 221.6
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P19",
+      "sequencia": 19,
+      "t_entrada_analise_s": 33.6,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P19_foto.jpg",
+        "sha256": "3eee63d42e4504cfd9f8684010ca7370d19305dc63be202fcb5d80232161e3c4",
+        "quadro": 336,
+        "t_s": 33.6,
+        "nitidez": 228.6
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P20",
+      "sequencia": 20,
+      "t_entrada_analise_s": 37.1,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P20_foto.jpg",
+        "sha256": "5c352fb145a2aaf9117b2c0ad897d9bbba9f5cba23797081d82b2e0190bd532b",
+        "quadro": 371,
+        "t_s": 37.1,
+        "nitidez": 258.4
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P21",
+      "sequencia": 21,
+      "t_entrada_analise_s": 37.4,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P21_foto.jpg",
+        "sha256": "1a6a362ede8df7db0be6ab78b594e3dddcc5c83161074f4387d3a68f27383d67",
+        "quadro": 374,
+        "t_s": 37.4,
+        "nitidez": 271.3
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P22",
+      "sequencia": 22,
+      "t_entrada_analise_s": 39.5,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P22_foto.jpg",
+        "sha256": "a11bca3723f62676eb0e55af2aa1377cb3a8313673b93ddd1453d998f98f6283",
+        "quadro": 395,
+        "t_s": 39.5,
+        "nitidez": 275.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P23",
+      "sequencia": 23,
+      "t_entrada_analise_s": 40.0,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P23_foto.jpg",
+        "sha256": "e8f6235fa4c5c0b02c0b300fb667b2d7ab508b43bc23a0cc14546e7f477a6000",
+        "quadro": 400,
+        "t_s": 40.0,
+        "nitidez": 275.7
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P24",
+      "sequencia": 24,
+      "t_entrada_analise_s": 40.8,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P24_foto.jpg",
+        "sha256": "bd5d115556fa6c70ba54bcbae9bb0c8fc37ec0dd0876a715c5f11c9669231257",
+        "quadro": 408,
+        "t_s": 40.8,
+        "nitidez": 289.1
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P25",
+      "sequencia": 25,
+      "t_entrada_analise_s": 41.8,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P25_foto.jpg",
+        "sha256": "e94f42ac1957c98692eb0dcfa7cd6bf68ca7ea80b9a4406cc2a1fbf299a48cfa",
+        "quadro": 418,
+        "t_s": 41.8,
+        "nitidez": 278.4
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P26",
+      "sequencia": 26,
+      "t_entrada_analise_s": 42.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P26_foto.jpg",
+        "sha256": "b5b15727a733972e10fadcdbda36fa0f917a208a03bc60955221a5e3631d18c6",
+        "quadro": 423,
+        "t_s": 42.3,
+        "nitidez": 257.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P27",
+      "sequencia": 27,
+      "t_entrada_analise_s": 43.7,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P27_foto.jpg",
+        "sha256": "2a6047d29684a4a3280a977e8b7bf1be457d6770d05a2b6a5ed635e715ae675a",
+        "quadro": 437,
+        "t_s": 43.7,
+        "nitidez": 390.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P28",
+      "sequencia": 28,
+      "t_entrada_analise_s": 47.2,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P28_foto.jpg",
+        "sha256": "1f3eef7a4571e67dd885c516aa6b71f6af25635cb7d2ec737ae5621f05e9fb18",
+        "quadro": 472,
+        "t_s": 47.2,
+        "nitidez": 335.7
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P29",
+      "sequencia": 29,
+      "t_entrada_analise_s": 48.7,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P29_foto.jpg",
+        "sha256": "7c429e413b8283c53567471cee536fcc2c83831ca8456ff9e615b3388163f4b2",
+        "quadro": 487,
+        "t_s": 48.7,
+        "nitidez": 296.3
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P30",
+      "sequencia": 30,
+      "t_entrada_analise_s": 50.4,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P30_foto.jpg",
+        "sha256": "a50bdfcde90b01e0da16e608047fe926e18618c4213487a00bb86faa2fcbf6a9",
+        "quadro": 504,
+        "t_s": 50.4,
+        "nitidez": 327.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P31",
+      "sequencia": 31,
+      "t_entrada_analise_s": 50.6,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P31_foto.jpg",
+        "sha256": "fd5938ded3efd6365a90e19feae0293640ec87105f52438a763fe4191566975d",
+        "quadro": 506,
+        "t_s": 50.6,
+        "nitidez": 330.6
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P32",
+      "sequencia": 32,
+      "t_entrada_analise_s": 53.8,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P32_foto.jpg",
+        "sha256": "326486b9fc71da7eb862b267ee094fa630d806940ad444a92190bd6a64173896",
+        "quadro": 538,
+        "t_s": 53.8,
+        "nitidez": 317.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P33",
+      "sequencia": 33,
+      "t_entrada_analise_s": 54.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P33_foto.jpg",
+        "sha256": "5d7d6eb6a99aa3ca236193ae1204214ee88504396394b85d812d12369d4ce7d6",
+        "quadro": 543,
+        "t_s": 54.3,
+        "nitidez": 322.6
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P34",
+      "sequencia": 34,
+      "t_entrada_analise_s": 63.2,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P34_foto.jpg",
+        "sha256": "ef45d9455a610751d4aafcef95bb41e3d118ae552ce5c5925db8679635e96b20",
+        "quadro": 632,
+        "t_s": 63.2,
+        "nitidez": 267.9
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P35",
+      "sequencia": 35,
+      "t_entrada_analise_s": 64.6,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P35_foto.jpg",
+        "sha256": "0820d29928f4da96f5cf60b3a561b971cd75dc0e486418e53012bff0621045b6",
+        "quadro": 646,
+        "t_s": 64.6,
+        "nitidez": 249.4
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P36",
+      "sequencia": 36,
+      "t_entrada_analise_s": 66.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P36_foto.jpg",
+        "sha256": "2a05c295fd69a6eb99db42d16e2768997e27ae41c213417f5839c144a5a244f1",
+        "quadro": 663,
+        "t_s": 66.3,
+        "nitidez": 261.9
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P37",
+      "sequencia": 37,
+      "t_entrada_analise_s": 66.5,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P37_foto.jpg",
+        "sha256": "212ace38ff401c50f3df8b8b72ae7bf55c61e495e6be13eb6d3e15ad276b59e7",
+        "quadro": 665,
+        "t_s": 66.5,
+        "nitidez": 344.6
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P38",
+      "sequencia": 38,
+      "t_entrada_analise_s": 67.9,
+      "t_confirmacao_s": 68.0,
+      "status": "confirmada",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P38_foto.jpg",
+        "sha256": "5ce78b30442b1c79f143003f836ec9ce3b08b97840e05193f32bb8c457fa5576",
+        "quadro": 680,
+        "t_s": 68.0,
+        "nitidez": 368.5
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P39",
+      "sequencia": 39,
+      "t_entrada_analise_s": 68.2,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P39_foto.jpg",
+        "sha256": "d87d06ed26ede4b18dd62a063f2f278974a27eef9ef02917f589c507f0e5b163",
+        "quadro": 682,
+        "t_s": 68.2,
+        "nitidez": 380.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P40",
+      "sequencia": 40,
+      "t_entrada_analise_s": 68.2,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P40_foto.jpg",
+        "sha256": "d87d06ed26ede4b18dd62a063f2f278974a27eef9ef02917f589c507f0e5b163",
+        "quadro": 682,
+        "t_s": 68.2,
+        "nitidez": 380.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P41",
+      "sequencia": 41,
+      "t_entrada_analise_s": 69.1,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P41_foto.jpg",
+        "sha256": "2bc98feda17b9b43af5119075e3fa88c2dc4bb843fb5e346cd32bd03b77dad2d",
+        "quadro": 691,
+        "t_s": 69.1,
+        "nitidez": 372.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P42",
+      "sequencia": 42,
+      "t_entrada_analise_s": 72.0,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P42_foto.jpg",
+        "sha256": "2bea8b7f8e54e0af47c5b7657b4f8a824387642182f1cb4883e0e82ac02add99",
+        "quadro": 720,
+        "t_s": 72.0,
+        "nitidez": 377.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P43",
+      "sequencia": 43,
+      "t_entrada_analise_s": 74.1,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P43_foto.jpg",
+        "sha256": "2318ed7a0ca7bebb7cc5459b17df0f0e07c4bb6e4bbc1df9eb401d0830bc19c4",
+        "quadro": 741,
+        "t_s": 74.1,
+        "nitidez": 353.7
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P44",
+      "sequencia": 44,
+      "t_entrada_analise_s": 74.9,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P44_foto.jpg",
+        "sha256": "6e88c16d861bdef9fb9bd4781310c2dc6e9e12ab7b81b886aab6e5c7c9dcc1d4",
+        "quadro": 749,
+        "t_s": 74.9,
+        "nitidez": 636.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P45",
+      "sequencia": 45,
+      "t_entrada_analise_s": 75.0,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P45_foto.jpg",
+        "sha256": "551697e1afd7cac0261b44b982bb8bc146d657111ccb7d5afc5756146f534727",
+        "quadro": 750,
+        "t_s": 75.0,
+        "nitidez": 999.7
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P46",
+      "sequencia": 46,
+      "t_entrada_analise_s": 76.0,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P46_foto.jpg",
+        "sha256": "789748610346528bf00e6e796d61d256a60c032413c1fa7e03122f56547fdb64",
+        "quadro": 760,
+        "t_s": 76.0,
+        "nitidez": 597.4
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P47",
+      "sequencia": 47,
+      "t_entrada_analise_s": 78.8,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P47_foto.jpg",
+        "sha256": "74b56a0d646a1dc5b5a935e23a3fa1e57ea6ca34832d1c7da6471eb98bb11139",
+        "quadro": 788,
+        "t_s": 78.8,
+        "nitidez": 426.3
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P48",
+      "sequencia": 48,
+      "t_entrada_analise_s": 79.9,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P48_foto.jpg",
+        "sha256": "7dbb416bb7ec349e0c723dc4a054584c45adef72066c40cc3ade1f8e4ecb52ec",
+        "quadro": 799,
+        "t_s": 79.9,
+        "nitidez": 738.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P49",
+      "sequencia": 49,
+      "t_entrada_analise_s": 81.9,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P49_foto.jpg",
+        "sha256": "3ea7bf736f15be31ef3b0893c3ba72fe5a4d3eb099782f6ca0a6bfd273951946",
+        "quadro": 819,
+        "t_s": 81.9,
+        "nitidez": 604.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P50",
+      "sequencia": 50,
+      "t_entrada_analise_s": 84.4,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P50_foto.jpg",
+        "sha256": "69b801ff5b155c69d3e215b945824f3763777e33d58e881a8f03f0fc5fc6cf65",
+        "quadro": 844,
+        "t_s": 84.4,
+        "nitidez": 391.5
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P51",
+      "sequencia": 51,
+      "t_entrada_analise_s": 89.4,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P51_foto.jpg",
+        "sha256": "d0f4d54483f0b15eb40243f43830f4ae40dc9309bf5867fbfe5898a0e36fa2ac",
+        "quadro": 894,
+        "t_s": 89.4,
+        "nitidez": 335.8
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P52",
+      "sequencia": 52,
+      "t_entrada_analise_s": 92.5,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P52_foto.jpg",
+        "sha256": "fc8ddf27b71279fe79330cbae5842d43686948c540550317289ac1e2925e67e8",
+        "quadro": 925,
+        "t_s": 92.5,
+        "nitidez": 304.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P53",
+      "sequencia": 53,
+      "t_entrada_analise_s": 95.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P53_foto.jpg",
+        "sha256": "8b955dac5268b397960a8d1ee1fe1282f1d7999b1176dbbfbcb89042bc28025d",
+        "quadro": 953,
+        "t_s": 95.3,
+        "nitidez": 289.4
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P54",
+      "sequencia": 54,
+      "t_entrada_analise_s": 95.6,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P54_foto.jpg",
+        "sha256": "94edf032b8536c1615fca3a8cafe4563250faba450ed376cdfa3664067087033",
+        "quadro": 956,
+        "t_s": 95.6,
+        "nitidez": 453.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P55",
+      "sequencia": 55,
+      "t_entrada_analise_s": 95.7,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P55_foto.jpg",
+        "sha256": "b67cee71b586d1c5cffdd235bdfd89ee988021104de2ec7e0cbec02525526594",
+        "quadro": 957,
+        "t_s": 95.7,
+        "nitidez": 443.2
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P56",
+      "sequencia": 56,
+      "t_entrada_analise_s": 109.3,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P56_foto.jpg",
+        "sha256": "1c7ca52392d870096ef66f25ffa11e856ae31f18ce83f3c49e7b554fd74f031b",
+        "quadro": 1093,
+        "t_s": 109.3,
+        "nitidez": 561.1
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P57",
+      "sequencia": 57,
+      "t_entrada_analise_s": 110.5,
+      "t_confirmacao_s": 111.5,
+      "status": "confirmada",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P57_foto.jpg",
+        "sha256": "966278c8db5dfbea18427cfffab0ea8ac2214bcc7bc1236f0b1790c627971b45",
+        "quadro": 1109,
+        "t_s": 110.9,
+        "nitidez": 453.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P58",
+      "sequencia": 58,
+      "t_entrada_analise_s": 110.7,
+      "t_confirmacao_s": 111.4,
+      "status": "confirmada",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P58_foto.jpg",
+        "sha256": "966278c8db5dfbea18427cfffab0ea8ac2214bcc7bc1236f0b1790c627971b45",
+        "quadro": 1109,
+        "t_s": 110.9,
+        "nitidez": 453.0
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P59",
+      "sequencia": 59,
+      "t_entrada_analise_s": 112.2,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P59_foto.jpg",
+        "sha256": "ed19ad65cc7cd66e2c1570856be57acef71a81306bdb027b7a5f20e7c5e6d4bf",
+        "quadro": 1122,
+        "t_s": 112.2,
+        "nitidez": 436.2
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "2010-P60",
+      "sequencia": 60,
+      "t_entrada_analise_s": 115.8,
+      "t_confirmacao_s": null,
+      "status": "alerta",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "rol_2010/P60_foto.jpg",
+        "sha256": "9b24e7ea07de65afcccb91afaec2856c111446a20e63e4bbc989e1a3c098503f",
+        "quadro": 1158,
+        "t_s": 115.8,
+        "nitidez": 418.2
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    }
+  ],
+  "valoracao_rol": {
+    "exposicao_total_brl": 0.0,
+    "pecas_alto_valor": 0,
+    "limiar_alto_valor_brl": 1000.0
+  },
+  "conferencia_embalagem": null,
+  "eventos": [
+    {
+      "seq": 0,
+      "tipo": "abertura_rol",
+      "t_servidor": "2026-11-25T17:52:08-03:00",
+      "operador": "OP-01",
+      "id_peca": null,
+      "sha256_payload": "753499644ac599fd0d1acf750a18c69a8f1757e3e5207e505c4308f709cfb4ce",
+      "sha256_anterior": null
+    },
+    {
+      "seq": 1,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:49-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "4167cf5823e094c8849039947963eb2414dabf6e70ec1fed9c1c521147999ad9",
+      "sha256_anterior": "82f650d5ca85fe101be903aef28b3b9497f0d1eaa36641c6dd4310974a346463"
+    },
+    {
+      "seq": 2,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:49-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "83c46e05c79d368b3ae1ab6eb2552198cf5f3f68b03f8bea94b14633c902082d",
+      "sha256_anterior": "98122c8fb9998ad03571750c8f8cfe075454c6d5981d6526c826a76ec42125ce"
+    },
+    {
+      "seq": 3,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:49-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "4e321d1d165860adfb072a1b42320c0435c73ccba1fd89823ddd30102dfdaff1",
+      "sha256_anterior": "df5add36023cba02c0015ecc5c87ae2fdae504af1abb9caab98c478837c07457"
+    },
+    {
+      "seq": 4,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:50-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "b942ce5226773a9639e5929080471c50588fd6df95edbb0bac38c9ccb1e08297",
+      "sha256_anterior": "9f56ae58c146f1fa5edc3aba29c4c33fc198f7d90e732d97c8391e2eee73123e"
+    },
+    {
+      "seq": 5,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:50-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "675ddce1b4cc4f8e0e6315f26a89348feff47d2f8c1394898bd372bc3a90aa26",
+      "sha256_anterior": "9746aabf28952323a42e53ed43d8a82ecc6bcbac29e5c484092e311c1195318c"
+    },
+    {
+      "seq": 6,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:50-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "3210cac86a0b38c8531b138694a5dc48540d91c089a67a3f7439e556394aca78",
+      "sha256_anterior": "20a877854c73101bf5f11b507c15ad81a19c816c6c5e75fab7d80d177661e36d"
+    },
+    {
+      "seq": 7,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:50-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "bac16d5ff9193d416ec00c20178c64c3cefdccaa200dd9fdbe7c23c41530dacd",
+      "sha256_anterior": "9d63ee6f2bfb8b93f9570b3beb7150683d4969254a80ee60b028ca8a966cefc9"
+    },
+    {
+      "seq": 8,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:50-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "3b8fb20eb0d7434dcc8570e4f330c9b7936130fbc5964112a6269a24dd611c9e",
+      "sha256_anterior": "3a912fd84e08a207e56674da57298e4b07fa13ce3b8e1afc82bed4b46cd8667e"
+    },
+    {
+      "seq": 9,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:50-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "6f1f15ff0ed0a27b4d5bd69a377385d0327e085c9fe9b5854a44f89ef4e21cf0",
+      "sha256_anterior": "c84aaea73bf90885cdf778f75b22f1e463b8f61a44fe4c9099b96e5d29fff126"
+    },
+    {
+      "seq": 10,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:51-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "cc3e17e96c60af45cdd9c7870d4ffc4baf7911fa57cb088d6d8fd83411bc6c29",
+      "sha256_anterior": "327512406f302c0671b71e5d5bf0e13081d27a56bf0580bd979b09ff1a7d00f8"
+    },
+    {
+      "seq": 11,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:51-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "7f883571bd4946d0dcd4ee589534aad3b3498cc078daa9a0d8a5974d006afe9a",
+      "sha256_anterior": "60e6e771c58c199fe0196443e3380de934370001efc651693172e5cba494d552"
+    },
+    {
+      "seq": 12,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:51-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "3d3e47a4958fb52bb47e85ca7690b4b136de8ecc9524a5e760a8f719500c0c00",
+      "sha256_anterior": "e254ec2b55ce4580faba7fc1a23802031d296caf3172e60e63152e2ed7321621"
+    },
+    {
+      "seq": 13,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:51-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "1d999732099aaf0553327ad4a6c9d4483dec703f4c53a81305fed7fdd2ad786e",
+      "sha256_anterior": "de6b8e8691492276e0ba49d407b2b208ff85ba1a61f0246c5b5911e03bbc0a0e"
+    },
+    {
+      "seq": 14,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:51-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "02f0a65e177096a8335dcbd404efdd758566fdf6a2cb131628f5da338167bbe2",
+      "sha256_anterior": "5ea101e94df2f916f03c58d758282f0876bd1e4de8e82cf892b3c0ae6ec4f53a"
+    },
+    {
+      "seq": 15,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:51-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "954522ad9c2a080312717becfb4c8bf0cd00fbdb24eef4537df710da0c11f3b9",
+      "sha256_anterior": "4e2b7e3fd5c8e9a1180dd38933be1f7054daf7f4feb0585f6cf97711bb703a85"
+    },
+    {
+      "seq": 16,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "739f2ebd3fe004b54d2a832aa4989ee581e59c808b6222a2477aa92cb8d17eda",
+      "sha256_anterior": "257cf568092ea24d9a9361592442d285184c68b792aeb6f13b697b14e711287a"
+    },
+    {
+      "seq": 17,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "bea51969a05bc1797f3e4abbf1956874ab88786f098dd8223b6844a05594afc7",
+      "sha256_anterior": "82358cbd849ae85001c06556ec4a46fc2939e6d561be67688168ee6ba0b11800"
+    },
+    {
+      "seq": 18,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "ca6df43ee1ffe6fae9eddb6389ba86db9b15e75371a748220263c02a1b6c5af5",
+      "sha256_anterior": "9e1270b9ce01d8ba7434486cd1909c1b031a2ced7b83fec2691818d696d774c3"
+    },
+    {
+      "seq": 19,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "d8d0c14c715f3aeb01ec28b1be391100a2aee2f3881c10156b51ab807ade1a43",
+      "sha256_anterior": "c891a082fefcda5d3caf4667c391940777a04c2d9d4a6ceab7b20f653a81b400"
+    },
+    {
+      "seq": 20,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P01",
+      "sha256_payload": "a6532e982b571ad005ac4233bea1998882212723303a3f4866ccae9db87c7a20",
+      "sha256_anterior": "fdc940518fab2919c14585d1b9a0e21703ff975b5361dd562ea774c332251124"
+    },
+    {
+      "seq": 21,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P02",
+      "sha256_payload": "1098b760f564f4e6e299d9079be5190e6cdb606ebe7edb642025b8ae2e0f2c01",
+      "sha256_anterior": "9ce735d2e9dc0c41fb05ebe498e9e699adccccf2fadf982d0d6673e8e0193696"
+    },
+    {
+      "seq": 22,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P03",
+      "sha256_payload": "0a48fab5209ae4b5178a21058b931fd4969c473d25468ab99fd684c011b501b0",
+      "sha256_anterior": "ba47b8ce6339c2660b09484532fafa937e7919e571a0bdcbaa7a3f5ff34dcdff"
+    },
+    {
+      "seq": 23,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P04",
+      "sha256_payload": "3dfec3ed92908abf681eadbe5c6cdc7ebfac41df784b93d33a25d3717e39de64",
+      "sha256_anterior": "1505a9cad332975a6eb85cfbfd9a983bdfcd5786333742a49ddbb98f204b67e8"
+    },
+    {
+      "seq": 24,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:52-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P05",
+      "sha256_payload": "11edcba243e8da2e8a7a6c51c51f81a847415f398a295041f264d8e856ee6ed6",
+      "sha256_anterior": "b30c127b59fb97a2ac8f24063517b02b7d5d1f1ae38f8ac0fdc080de2e497af9"
+    },
+    {
+      "seq": 25,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P06",
+      "sha256_payload": "37bf1d168f27a4eb512f78a523b090b31ae994a3c096a1f2be34ebcccdccff65",
+      "sha256_anterior": "e03e14f7a1644227fd490df3a630358d851f8aa9abaea56d890db6b475a393dc"
+    },
+    {
+      "seq": 26,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P07",
+      "sha256_payload": "ff5690f951b17cf44ec96d3b6c888b4d2abc8f3f817962056b94c6aeaf8b33ca",
+      "sha256_anterior": "e72b62835a623fc81814853cd54d9845fa380cad7cf85011fbce5983b0cfba97"
+    },
+    {
+      "seq": 27,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P08",
+      "sha256_payload": "676b30c4e1ead89eb41db4b6133f3e2f8890a30429e406a846158d85cc9316af",
+      "sha256_anterior": "3170ff72fbf50f3401a041ee34294e9fa3bd3d4c8d8cc30a19915628c779928c"
+    },
+    {
+      "seq": 28,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P09",
+      "sha256_payload": "bad0f79614a11a02b3a8a0604a6298a6a912e75170bf701db59b5b9314eeeb2c",
+      "sha256_anterior": "0679089968b443a4e2df6a522326ecde8bb86153fbcfff239e8930a99665ab88"
+    },
+    {
+      "seq": 29,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P10",
+      "sha256_payload": "326e3aecc0f9bc4b8bf9694f57c7e856c4916f18fcc6bd89fa250881f6ba4501",
+      "sha256_anterior": "a197421212ac26f8004ac002770478e68fa60bdcaa6522bb0983a2a09f98e0d5"
+    },
+    {
+      "seq": 30,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P11",
+      "sha256_payload": "86619942c7da6387977ce8f13eb12fcab184e6d492796e44b59c6941cf4b0e56",
+      "sha256_anterior": "5d3e7a5c5e149fe597425149de2142fccf4f9546dc5105d8d19c04af9459748c"
+    },
+    {
+      "seq": 31,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P12",
+      "sha256_payload": "488532bd12f3c53225d7ecdc394920e9acd9d473df1af607c5433eb2e15b8829",
+      "sha256_anterior": "8fbddbf7b1745f7770d08d8d837b0af5abc4d8b5b10beda7f457877344ff5514"
+    },
+    {
+      "seq": 32,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:53-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P13",
+      "sha256_payload": "7e951e82ab0fcd0c4d409258b023dd5131d6218dcb7bae3daf0b09a5b28e6aed",
+      "sha256_anterior": "a51f8c637decc36f8eb738d7daab31e59e8091fb8f26250d5b4f9f1d83992ce3"
+    },
+    {
+      "seq": 33,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:54-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P14",
+      "sha256_payload": "3b26a812501915b54f51bdfa0876fd9ac4dbe23c15a98c9858c386c3d57a8926",
+      "sha256_anterior": "f758605c07fc33d3f3b3c01e8905c9a24dd352dbbcf4896cf4976113670634ce"
+    },
+    {
+      "seq": 34,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:54-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P15",
+      "sha256_payload": "591baaa82fc9d1571585fa6b2a6ba7b9b2bc041a1068d2b4b38cddc5b0b97e4d",
+      "sha256_anterior": "6a34e20e73deca232eb7e1ceb08d7d78cd8acbc99920d1a30664ced972573f17"
+    },
+    {
+      "seq": 35,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:54-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P16",
+      "sha256_payload": "0a0b297c3f4f244182d6283d183580e3fca0597efc098dd40d989cfeed56a659",
+      "sha256_anterior": "0f52ea470f91ef0793a3d4475f28771acbf2d3e64d64ab5b9ebc68edfdd45440"
+    },
+    {
+      "seq": 36,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:54-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P17",
+      "sha256_payload": "493abc7907aad239ce23c57ee1f1cbaccc67c3764ca19d8f0a2e4181a8004349",
+      "sha256_anterior": "2f62a5523647b9b4682f15d2aaae757f2372a61b0c0ab512755dd7d1a6ada79b"
+    },
+    {
+      "seq": 37,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P18",
+      "sha256_payload": "dd20b6ad317073c0a1e7351db0f8b35ca86dd94fc268a3f69d18298aac0a9fe0",
+      "sha256_anterior": "88e24d330478f8311a10bd558feb221a53dc65e59382eea0554a70fcf65b0cd9"
+    },
+    {
+      "seq": 38,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P19",
+      "sha256_payload": "a1fa7c9ec7c96946d5b103a43d6db57cf3b498dad9c9fb2709ac0e06218f27f6",
+      "sha256_anterior": "f2e89f02f9703427fca267daa2e4084c59a960c11f7ccd7475e0d86cefea0aea"
+    },
+    {
+      "seq": 39,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P20",
+      "sha256_payload": "db180782aabe1b8abecd7906f6ff92cbdd7dea9695ddfd74e277a3b1dd6f7f9b",
+      "sha256_anterior": "d9e41c7c4d5705d005214d6550391e660a8a3956e9d5b69ffb55ad428d7efcb4"
+    },
+    {
+      "seq": 40,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P21",
+      "sha256_payload": "82d19e7eabf97b50382d2ed86b2232552fa9088fdd92158dbaea04718e09066e",
+      "sha256_anterior": "46989d6e68fc99b2ed52c3ef7439c17bb10db818c82084d19c002f1d06c8a02a"
+    },
+    {
+      "seq": 41,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P22",
+      "sha256_payload": "ecf08847a7d4d532fdc6690648dc9733eae3a08d51e5e4c343b4dde4664a8676",
+      "sha256_anterior": "04a2bd4080511a87705348fc56c0246bf8fa21bbcaa1a26544e81db37831ab30"
+    },
+    {
+      "seq": 42,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P23",
+      "sha256_payload": "62a035a86fa3df2f0c3ebd799b03702eef93fae170b54d757eb5dad5e2666d3f",
+      "sha256_anterior": "c51281eef54c65b7f794f9ea7a19a5a7ea3432afbc871a68716f1217a1911764"
+    },
+    {
+      "seq": 43,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P24",
+      "sha256_payload": "2a65b5052ad70364eb8b749c38222282a6c7844a7a2e0efbba816af294de3571",
+      "sha256_anterior": "2e654989fdb6d2cf7c6ada774e1ce8f6c50cc1245bea9616b194bef4985cf39d"
+    },
+    {
+      "seq": 44,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P25",
+      "sha256_payload": "98f8b4eda2f6974f915bf7db1303acd1960963a74bc23c715e155a2bac43b46f",
+      "sha256_anterior": "2e05d67b7e8609da592264afce596a0a5a455a4f02ca041a99079d5c3d88cf85"
+    },
+    {
+      "seq": 45,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P26",
+      "sha256_payload": "78ed6142aa6ec14e3c9d819e608fa81c53223628ae96a8caa4d1546e7037587e",
+      "sha256_anterior": "a965f43fc1a41c45711398f0d973add97856fea8c23465fa87386e301cdce1c4"
+    },
+    {
+      "seq": 46,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:56-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P27",
+      "sha256_payload": "ab4c92f0bc9cfef7748f96f25c2d36fc1caba8f0b0666fb4d54689cea826ad1d",
+      "sha256_anterior": "5736e93d30dbf22f4f13aedfd41d214e9507f6596244e10adb0db6cf6b0552ed"
+    },
+    {
+      "seq": 47,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:56-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P28",
+      "sha256_payload": "fb882bfdd182b06bf2ea08b63672d3a925e913a2f595c16e9cde4114b58ad474",
+      "sha256_anterior": "c3967ed218b9311ccfaf67e7ba88fd0433ef702364d421cef19716b6cbb7016e"
+    },
+    {
+      "seq": 48,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:56-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P29",
+      "sha256_payload": "baab3eb58e0b0c83860787a4bc90fcf28a94cf5cfd9fb955d8ec6f89ae07c58e",
+      "sha256_anterior": "d2a2ca22e6776e91f55fc9b8412f13aa90c9fa4d4267de8e12695c4e05d16e68"
+    },
+    {
+      "seq": 49,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:56-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P30",
+      "sha256_payload": "6e17db0e8a4cb7102027b840a53ec1f5f03074f5418b87b292614e7740613ced",
+      "sha256_anterior": "a1d51cea5cf9a3222c5f2a7bec9fed0beeab5a71896781471821d32658955594"
+    },
+    {
+      "seq": 50,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:56-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P31",
+      "sha256_payload": "d4ccc18052a238f444eef02fd9a10d65b50ded3e107e2938d3c980a3a7ba5ec8",
+      "sha256_anterior": "16a0c84c6edc06f46f042a6557a79db8c51bd59f3297c63560b47b089f53bdb9"
+    },
+    {
+      "seq": 51,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:57-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P32",
+      "sha256_payload": "d726508fff125debaa1017073c88f082b405256bd0922c6b7393d217cf9877a9",
+      "sha256_anterior": "a90211f4a921585f10e53a9e173c22bd964da631a30e1ae66ecfc1bd03b0cae8"
+    },
+    {
+      "seq": 52,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:57-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P33",
+      "sha256_payload": "c78c7cd9d427037ea1c584b5309b4f06de253b84b0548760d71b2628a5352854",
+      "sha256_anterior": "8c167d4314999466ec7551ac3c7b8c1829957f384a4ca23a69d65a4beb4483c9"
+    },
+    {
+      "seq": 53,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:57-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P34",
+      "sha256_payload": "79cfb8bfe490e0558648d2b3ef16da9d221247a14fac31f7580d812dd3d9548a",
+      "sha256_anterior": "a03e6f26d1b3767d5c3035700414d47ff6cefd520388e775942619753f5adb91"
+    },
+    {
+      "seq": 54,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:57-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P35",
+      "sha256_payload": "b58ee649dc152812a5deadd92434f9650e9926bb20dea90362f978f0257db569",
+      "sha256_anterior": "916de7d46e5d0cf804f1c90b8e4467ff89a45139b0fa6f018f55ebf5135e5cf4"
+    },
+    {
+      "seq": 55,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P36",
+      "sha256_payload": "56fc68e098f0528a1cad24cbc19e91d278762ae0efa0c1d5ca541a51e4a080e9",
+      "sha256_anterior": "e7444b3885e57ba77b2ec03e3c651396f8c3ed987850c00097e5e315ab0ac1ac"
+    },
+    {
+      "seq": 56,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P37",
+      "sha256_payload": "fffd844912b2e704acc08eb2fa699727c605c103d5ae8741d0764570fe62785a",
+      "sha256_anterior": "d316fd28dc4fe450745d9079185f1118848da1da335a018ea39137ef373c517a"
+    },
+    {
+      "seq": 57,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P38",
+      "sha256_payload": "d16a31a77575b60aee4fe2d145e6d89bf901a206d004750b8c7aa61c3b886e16",
+      "sha256_anterior": "c8da6dbf3f792b3df69c0487d11975572ea4fec4f13c0d71ac482214f7a2ebfc"
+    },
+    {
+      "seq": 58,
+      "tipo": "peca_confirmada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P38",
+      "sha256_payload": "8e0b80f59bdf4a92a10f30ceb49100a2a05d63b64724ea3bb845b6bd1468c843",
+      "sha256_anterior": "4948760b97ac992f881b4e9f06c8deb153f7d59b596aece7aaf90e4c6eaa045d"
+    },
+    {
+      "seq": 59,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P39",
+      "sha256_payload": "24ba6009e76c6cac3c182d8a856865164b11480d1a8e473e3d561d0983f8c9ff",
+      "sha256_anterior": "6eeac2bd6cc3f3e3447e1198598a874a50de11ae586edf7385b7f5d0141e0b40"
+    },
+    {
+      "seq": 60,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P40",
+      "sha256_payload": "24ba6009e76c6cac3c182d8a856865164b11480d1a8e473e3d561d0983f8c9ff",
+      "sha256_anterior": "2f92685e41fc673e6ba466c9d5b37700bbcebe089814c3f803a3774f423ca1f5"
+    },
+    {
+      "seq": 61,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P41",
+      "sha256_payload": "56ae97e349006143b73e940087b4e723eb31475e7bc6c47711d4b8a649b203c0",
+      "sha256_anterior": "b0b3aab3f95841b42548d7374a3b1142aeb03bf9009b9533a42c63604532c27d"
+    },
+    {
+      "seq": 62,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P42",
+      "sha256_payload": "08882a58513728f62721c88b5befb2a3027b88f4eb29c86238e33d61df95e1d3",
+      "sha256_anterior": "ee10048f4212c1043c1c7c1584db9bb9cc7582a753f05d38ee08d9c73dd5a48f"
+    },
+    {
+      "seq": 63,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P43",
+      "sha256_payload": "8373074034ff01043d7446228009c48aaf27205be6a366fb37aef199c2749b02",
+      "sha256_anterior": "5d8842acebe4354f00b37f4f58325a4c571cb78cdef7a50fc8af5a6ed4ba0799"
+    },
+    {
+      "seq": 64,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P44",
+      "sha256_payload": "994ba7de348200ddc82cb9ea1c20ab199a805cc84b6335304d9675324eec61cf",
+      "sha256_anterior": "8d65a7496462964763be7bdc05341749b6643887773e8c92d9182a67a9e620ac"
+    },
+    {
+      "seq": 65,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:58-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P45",
+      "sha256_payload": "4c00fe8307c1f7661948b4e1388f1b3e7cd3423eb5634dfa1bfec72d32b5c30e",
+      "sha256_anterior": "c5f096a8b994c8880d3ab6719d7697141d7685f4f9beaf4504d34910f61588d1"
+    },
+    {
+      "seq": 66,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:59-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P46",
+      "sha256_payload": "dd11680895bfd2efafa5fede7be8aa9c839b1acb127b7f309be07ee42631830d",
+      "sha256_anterior": "af83d101bb7e481d8ee1994de5391af33af175f60071a5bc1a5a456ee5d4c46e"
+    },
+    {
+      "seq": 67,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:59-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P47",
+      "sha256_payload": "1c1ad60d6ad6445efe678a6f17d89c52b6ce5e53e2442e1b36862cbba7742a4b",
+      "sha256_anterior": "726c93628c7711afe0110215412cc0ac4e58b492a2c3af1880f2811bae749a39"
+    },
+    {
+      "seq": 68,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:59-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P48",
+      "sha256_payload": "5dd204835c0bdfc17c103f0ae8f928c86ea8fdf5c39d65cb971d32f715389762",
+      "sha256_anterior": "3f149d0abae7946dd4a308d7a6134b2f88dde35d6de2df6ef33553a30828acc6"
+    },
+    {
+      "seq": 69,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:59-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P49",
+      "sha256_payload": "f4842c986b32c3472d0442176294d447e563fccf082bcc682041ae9f7665542a",
+      "sha256_anterior": "5e3a7eaf4e933ef00ebe0268a9cf5ddd44173a654b94bf3af9df8cdc6b4456b8"
+    },
+    {
+      "seq": 70,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:52:59-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P50",
+      "sha256_payload": "aef7976c76aa18d0be30b10051d1e6d25a8fb31722a08b5184d61e30dc5b08d5",
+      "sha256_anterior": "b637d64fac4b71186a460b4d742f159ce1802e0705a8c6f0941e06a8b29d0571"
+    },
+    {
+      "seq": 71,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:00-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P51",
+      "sha256_payload": "38dc03d2a50dfc3f8fe6109367196c286185926e725e97d0835580b61c131908",
+      "sha256_anterior": "e64b71513a9aa15565937e3b67a1e2fbbbf3c12f6e8a965b23ae3fcf2c61aaa3"
+    },
+    {
+      "seq": 72,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:00-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P52",
+      "sha256_payload": "9c430078bf523bc27a32b397e2cbe69925d76deafa1f7eca855dbd77b4a6915b",
+      "sha256_anterior": "56a2345082918f474a44ab09b8da807744d021ef24a59cdf6cd1ef491481f2a5"
+    },
+    {
+      "seq": 73,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:00-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P53",
+      "sha256_payload": "be73e7a4458601eace85cabe48dbbb12389689344a317cec31ef668334774643",
+      "sha256_anterior": "bbfe39af3961c649936d79af62f2fad9e9f7e397a79d705fc7cbdb5b9850e5fd"
+    },
+    {
+      "seq": 74,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:00-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P54",
+      "sha256_payload": "3e6774922009f8665b12b399a7fc7e03e9ec2144452080f8fba608378c1d142f",
+      "sha256_anterior": "0b9720dda2dac085f97bb6e0d62fa87b5a4adb8b4222a95d513f463dfdb78706"
+    },
+    {
+      "seq": 75,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:00-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P55",
+      "sha256_payload": "4b486c32350008a2c59be0dd0a987db828c383a145cecafb0f587015f9417cab",
+      "sha256_anterior": "b0ed198f2e12435023d33c9c905e331d70d8ff5203dd11a27471abe39df28a05"
+    },
+    {
+      "seq": 76,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:00-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P56",
+      "sha256_payload": "ce0b9346a44aa5f3a7bdbb89930d93f21ffe8000e0441d7573334ff675d66495",
+      "sha256_anterior": "4c69b05d10b6f83493c97347c88af84afd89ecc766c0bda581efeac5ee600493"
+    },
+    {
+      "seq": 77,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:01-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P57",
+      "sha256_payload": "ebba6a00cdb49bf8ad4f196ae339e7db1d3b21739802f45f848fc7547be6b7a5",
+      "sha256_anterior": "a313a3894e8bac4f153539c2e7372805a2798a811ff020e09a464db22b32dbeb"
+    },
+    {
+      "seq": 78,
+      "tipo": "peca_confirmada",
+      "t_servidor": "2026-11-25T17:53:01-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P57",
+      "sha256_payload": "6bd95cf5223240c66c0a758f1e3f1042264947a670b6d87a7ae878690315670d",
+      "sha256_anterior": "958fc52280d8c88d3f7ea0ffef50c62a2cd0f736bd93f753ea33080ae669897c"
+    },
+    {
+      "seq": 79,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:01-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P58",
+      "sha256_payload": "bced4c7fc0c0317a2187f7b978f6b2b943a70b2801fd98251566f9e4c26b52b6",
+      "sha256_anterior": "edf6a6d9f49c5c04a353947f143365a23626e13e429f934a49bb8b1b67e49f29"
+    },
+    {
+      "seq": 80,
+      "tipo": "peca_confirmada",
+      "t_servidor": "2026-11-25T17:53:01-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P58",
+      "sha256_payload": "3058d82d4f2e8185b55cadbf0e13b8ff1b8601c854e169dd79b6a4e19e1d2b92",
+      "sha256_anterior": "df804a0e55ca86b317766cd4286f8f37fa5237f767995616d5c9e6c6db3febd4"
+    },
+    {
+      "seq": 81,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:01-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P59",
+      "sha256_payload": "1e82cb8176d29f599c5ec7265a1e71a310d0ff38c8b754d1c34ff2ed4c1bd00f",
+      "sha256_anterior": "74b1ea235232f5038a89fc6f2b0eeb161e413b8267046040eca0e81ea7e555a1"
+    },
+    {
+      "seq": 82,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-11-25T17:53:02-03:00",
+      "operador": "OP-01",
+      "id_peca": "2010-P60",
+      "sha256_payload": "6566d81b522b8603c8cd46244833e7a69bf38c22752f170fe4bf9571529fbb48",
+      "sha256_anterior": "8aa8d4104bcda41c4a9e962c39714aa4b3a134b7370fb469bfd1ff17d8920e10"
+    },
+    {
+      "seq": 83,
+      "tipo": "fechamento_triagem",
+      "t_servidor": "2026-11-25T17:53:02-03:00",
+      "operador": "OP-01",
+      "id_peca": null,
+      "sha256_payload": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "sha256_anterior": "4ac06799e4b1b4f4d12062375e26d0fda286454eeac2c01ee11d661625f46ab6"
+    }
+  ],
+  "execucao": {
+    "modulo_versao": "equipe-2026.2 0.1.0",
+    "inferencia_local": true,
+    "dispositivo": "Intel Xeon 2,8 GHz, 2 vCPU, 7 GB RAM, ociosa (nuvem)",
+    "latencia_ms_por_peca": {
+      "mediana": 131.9,
+      "p95": 303.1,
+      "max": 2992.2
+    }
+  },
+  "integridade": {
+    "gerado_em": "2026-11-25T17:53:02-03:00",
+    "sha256_documento": "02c8e756fd2755f7f0e0bfbf9931f186e40538c8a0959bc582323b6324c9ca46"
+  }
+}

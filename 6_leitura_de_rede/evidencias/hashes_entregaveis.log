@@ -1,0 +1,17 @@
+Hashes dos entregáveis do critério 7 (task-2, teammate rede-marketing)
+data: 2026-10-30T13:45:17+00:00
+comando: bash ExecucaoTotal/rede/rodar_tudo.sh  ->  EXIT=0 (4/4 scripts)
+dados: SIMULADOS (rol 1001 fictício, cliente pseudônimo CLI-A)
+
+ecd83d8a506c880e124aad839f13014a8dccf84c073e6ec963a911e8f6dc5a45  gerar_figura4.py
+65186b6da7bac42ee59719ad6614d0745f42aa7ff65d9750fd78752b8db282d4  grafo_bipartido.py
+bb91222b9be1b9f0bf693becd42b893747d96e3bfde1a221f02e07dc7ee57009  grafo_temporal.py
+e0f77596b8a2e71e6a59bc6f679d1012f1a97a980abefdafb692a2f2a21398b1  verificar_figuras.py
+b1c84911bf6c0a3b1660fc47901ce845f5c9c196990b08370310e79f925343e6  rodar_tudo.sh
+ec545ba97bc24f021caa66171a7b02ea238e6fd1e65f1c863ad5adb38b0c1a45  PAGINA_PROPONENTE.md
+b8c3c1726317903be32999a40e9b74404512ef4247ea79a61e3907622e330321  README.md
+ef2f38d4a5ac3950f7649450cc000bcc97be2e04f82c8ce9605421748e848002  figuras/fig4_duas_leituras_de_rede.png
+afe00b72b707d464631acf44876a8804558d6ba646cc096b3c8c532890b7da88  figuras/fig_emparelhamento_divergencia.png
+dc4ff18b10a60a6af18b2084286e795de12756c6c068774af077dc239601cf55  figuras/fig_temporal_avarias.png
+6f4b31f6f24a417adf914f841722727f2214c5045c2616cadc1ae3838824c1ff  resultados/grafo_bipartido.json
+a628576ec4f9b648525c53d4291511f48376bb98b12c89962dacf4f365d2f5a8  resultados/grafo_temporal.json

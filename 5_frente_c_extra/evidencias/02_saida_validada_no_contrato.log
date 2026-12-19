@@ -1,0 +1,32 @@
+$ cd ExecucaoTotal/frente_c
+$ PYTHONDONTWRITEBYTECODE=1 nice -n 19 ../.venv/bin/python - <<'PY'
+  # RF9-RF11 no rol 9001 (3 pecas): conferencia OK -> liberado;
+  # depois falta 1 peca e sobra 1 codigo estranho -> bloqueado.
+PY
+entrada: ['9001-P01', '9001-P02', '9001-P03']
+[ok] veredito=liberado divergencia=False bloqueado=False eventos_novos=5
+   cadeia ok: True
+[falta_peca] veredito=bloqueado divergencia=True bloqueado=True eventos_novos=6
+   ocorrencia: peca_sem_par: 9001-P03 esta na entrada e nao foi conferida
+   cadeia ok: True
+[peca_a_mais] veredito=bloqueado divergencia=False bloqueado=True eventos_novos=6
+   ocorrencia: peca_a_mais: 9001-P99 foi conferida e nao esta na entrada
+   cadeia ok: True
+gravado: saidas/rol_9001_ok.json
+gravado: saidas/rol_9001_falta.json
+gravado: saidas/rol_9001_a_mais.json
+canonico rol_9001_embalagem.json sera' escrito pela tela (etapa 5); caso a mais bloqueado = True
+entrada intacta: True | eventos na entrada: 9
+EXIT_GERAR=0
+
+$ ( cd ../../Projeto_CFTV_Lavanderia && PYTHONDONTWRITEBYTECODE=1 nice -n 19 \
+      ./.venv/bin/python kit/validar.py ../ExecucaoTotal/frente_c/saidas/<arquivo>.json )
+$ kit/validar.py rol_9001_ok.json
+OK — ../ExecucaoTotal/frente_c/saidas/rol_9001_ok.json é válido contra o contrato 1.0.0: 3 peças, 1 avarias, 14 eventos encadeados, hash do documento confere.
+EXIT_VALIDAR_rol_9001_ok.json=0
+$ kit/validar.py rol_9001_falta.json
+OK — ../ExecucaoTotal/frente_c/saidas/rol_9001_falta.json é válido contra o contrato 1.0.0: 3 peças, 1 avarias, 15 eventos encadeados, hash do documento confere.
+EXIT_VALIDAR_rol_9001_falta.json=0
+$ kit/validar.py rol_9001_a_mais.json
+OK — ../ExecucaoTotal/frente_c/saidas/rol_9001_a_mais.json é válido contra o contrato 1.0.0: 3 peças, 1 avarias, 15 eventos encadeados, hash do documento confere.
+EXIT_VALIDAR_rol_9001_a_mais.json=0

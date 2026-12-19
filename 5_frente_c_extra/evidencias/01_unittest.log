@@ -1,0 +1,22 @@
+$ cd ExecucaoTotal/frente_c && export PYTHONDONTWRITEBYTECODE=1
+$ nice -n 19 ../.venv/bin/python -m unittest -v
+test_caso1_sem_divergencia_libera (testes_conferencia.TestConferencia.test_caso1_sem_divergencia_libera) ... ok
+test_caso2_peca_faltando_bloqueia (testes_conferencia.TestConferencia.test_caso2_peca_faltando_bloqueia) ... ok
+test_caso3_peca_a_mais_bloqueia (testes_conferencia.TestConferencia.test_caso3_peca_a_mais_bloqueia) ... ok
+test_divergencia_bate_com_a_regra_do_kit (testes_conferencia.TestConferencia.test_divergencia_bate_com_a_regra_do_kit)
+Mesma regra de coerencia do kit/validar.py (secao 'embalagem'). ... ok
+test_duplicada_bloqueia (testes_conferencia.TestConferencia.test_duplicada_bloqueia) ... ok
+test_modo_degradado_por_contagem (testes_conferencia.TestConferencia.test_modo_degradado_por_contagem) ... ok
+test_operador_invalido_e_rejeitado (testes_conferencia.TestConferencia.test_operador_invalido_e_rejeitado) ... ok
+test_peca_trocada_bloqueia (testes_conferencia.TestConferencia.test_peca_trocada_bloqueia) ... ok
+test_registro_imutavel_nao_sobrescreve (testes_conferencia.TestConferencia.test_registro_imutavel_nao_sobrescreve) ... ok
+test_rf9_grade_traz_foto_e_avarias (testes_conferencia.TestConferencia.test_rf9_grade_traz_foto_e_avarias) ... ok
+test_rf9_recupera_rol_pelo_codigo (testes_conferencia.TestConferencia.test_rf9_recupera_rol_pelo_codigo) ... ok
+test_saida_real_rol_9001 (testes_conferencia.TestConferencia.test_saida_real_rol_9001) ... ok
+test_salvar_e_reler (testes_conferencia.TestConferencia.test_salvar_e_reler) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.061s
+
+OK
+EXIT=0

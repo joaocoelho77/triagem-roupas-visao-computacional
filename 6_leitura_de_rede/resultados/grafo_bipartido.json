@@ -1,0 +1,80 @@
+{
+  "rotulo": "dados simulados — rol 1001 (fictício), sem dado de cliente",
+  "semente": 42,
+  "tolerancia_mm": 1.5,
+  "casos": [
+    {
+      "chave": "a",
+      "titulo": "(a) sem divergência",
+      "descricao": "o rol fecha: toda peça triada foi conferida e é a mesma peça",
+      "n_entrada": 12,
+      "n_saida": 12,
+      "n_arestas": 12,
+      "emparelhamento_maximo": 12,
+      "emparelhamento_hopcroft_karp": 12,
+      "algoritmos_concordam": true,
+      "fecha_o_rol": true,
+      "divergencias": []
+    },
+    {
+      "chave": "b",
+      "titulo": "(b) 1 peça faltando",
+      "descricao": "a peça E-07 foi triada mas não chegou à embalagem",
+      "n_entrada": 12,
+      "n_saida": 11,
+      "n_arestas": 11,
+      "emparelhamento_maximo": 11,
+      "emparelhamento_hopcroft_karp": 11,
+      "algoritmos_concordam": true,
+      "fecha_o_rol": false,
+      "divergencias": [
+        {
+          "tipo": "faltando",
+          "entrada": "E-07",
+          "saida": null,
+          "motivo": "peça triada na entrada e ausente na conferência da embalagem"
+        }
+      ]
+    },
+    {
+      "chave": "c",
+      "titulo": "(c) 1 peça a mais",
+      "descricao": "apareceu na embalagem uma peça que não foi triada",
+      "n_entrada": 12,
+      "n_saida": 13,
+      "n_arestas": 12,
+      "emparelhamento_maximo": 12,
+      "emparelhamento_hopcroft_karp": 12,
+      "algoritmos_concordam": true,
+      "fecha_o_rol": false,
+      "divergencias": [
+        {
+          "tipo": "a_mais",
+          "entrada": null,
+          "saida": "S-13",
+          "motivo": "peça conferida na embalagem que não foi triada na entrada"
+        }
+      ]
+    },
+    {
+      "chave": "d",
+      "titulo": "(d) 1 peça trocada",
+      "descricao": "a etiqueta 1001-05 confere, mas o item é outra peça (tipo/material/medida não batem)",
+      "n_entrada": 12,
+      "n_saida": 12,
+      "n_arestas": 11,
+      "emparelhamento_maximo": 11,
+      "emparelhamento_hopcroft_karp": 11,
+      "algoritmos_concordam": true,
+      "fecha_o_rol": false,
+      "divergencias": [
+        {
+          "tipo": "trocada",
+          "entrada": "E-05",
+          "saida": "S-05",
+          "motivo": "a etiqueta confere, mas o item não é a mesma peça (camisa/algodao ≠ toalha/linho)"
+        }
+      ]
+    }
+  ]
+}

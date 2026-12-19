@@ -1,0 +1,5 @@
+[frente_c-http] "GET /health HTTP/1.1" 200 -
+[frente_c-http] "GET / HTTP/1.1" 200 -
+[frente_c-http] "POST /conferir HTTP/1.1" 200 -
+[frente_c-http] "POST /conferir HTTP/1.1" 200 -
+[frente_c-http] "GET /saida.json HTTP/1.1" 200 -

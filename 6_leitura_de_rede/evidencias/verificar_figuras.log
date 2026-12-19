@@ -1,0 +1,15 @@
+==============================================================================
+VERIFICAÇÃO DAS FIGURAS — critério 7 (dados SIMULADOS)
+==============================================================================
+
+1) arquivos PNG
+  fig4_duas_leituras_de_rede.png: 2550×1530 px, 315 kB, tinta 4.42%, margens {'esquerda': 143, 'topo': 37, 'direita': 119, 'base': 13}
+  fig_emparelhamento_divergencia.png: 2295×1530 px, 304 kB, tinta 6.60%, margens {'esquerda': 122, 'topo': 37, 'direita': 104, 'base': 18}
+  fig_temporal_avarias.png: 2380×1292 px, 281 kB, tinta 11.58%, margens {'esquerda': 46, 'topo': 32, 'direita': 24, 'base': 14}
+
+2) sobreposição de rótulos + rótulo “dados simulados”
+
+------------------------------------------------------------------------------
+OK: 3 PNG presentes, sem texto cortado na borda, sem rótulo sobreposto
+    e todos rotulados como DADOS SIMULADOS.
+Lembrete: são figuras de DADOS SIMULADOS; nenhuma meta é declarada atingida.

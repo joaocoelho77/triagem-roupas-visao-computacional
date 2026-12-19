@@ -1,0 +1,136 @@
+{
+  "rotulo": "dados simulados — cliente pseudônimo CLI-A, rol 1001 (fictício)",
+  "cliente_pseudonimo": "CLI-A",
+  "rol": "1001",
+  "visita_1": "2026-10-02",
+  "visita_2": "2026-10-16",
+  "dias": 14,
+  "limiares_simulados": {
+    "salto_mm": 2.0,
+    "estavel_mm": 0.5,
+    "taxa_referencia_mm_dia": 0.25
+  },
+  "grafo": {
+    "vertices": 37,
+    "arestas": 44
+  },
+  "pecas": [
+    {
+      "id": "P01",
+      "tipo": "camisa",
+      "local": "manga esquerda",
+      "v1": 8.0,
+      "v2": 9.2,
+      "reidentificada": true,
+      "confianca": 0.91,
+      "delta_mm": 1.2,
+      "taxa_mm_dia": 0.086,
+      "classificacao": "desgaste_de_uso",
+      "motivo": "crescimento lento (0.086 mm/dia)"
+    },
+    {
+      "id": "P02",
+      "tipo": "camisa",
+      "local": "barra",
+      "v1": 5.5,
+      "v2": 5.6,
+      "reidentificada": true,
+      "confianca": 0.88,
+      "delta_mm": 0.1,
+      "taxa_mm_dia": 0.007,
+      "classificacao": "sem_alteracao",
+      "motivo": "medida estável entre as visitas"
+    },
+    {
+      "id": "P03",
+      "tipo": "calca",
+      "local": "joelho direito",
+      "v1": 3.0,
+      "v2": 6.4,
+      "reidentificada": true,
+      "confianca": 0.84,
+      "delta_mm": 3.4,
+      "taxa_mm_dia": 0.243,
+      "classificacao": "dano_no_processo",
+      "motivo": "salto de +3.4 mm em 14 dias"
+    },
+    {
+      "id": "P04",
+      "tipo": "toalha",
+      "local": "canto",
+      "v1": 0.0,
+      "v2": 4.5,
+      "reidentificada": true,
+      "confianca": 0.79,
+      "delta_mm": 4.5,
+      "taxa_mm_dia": 0.321,
+      "classificacao": "dano_no_processo",
+      "motivo": "avaria que não existia na 1ª visita"
+    },
+    {
+      "id": "P05",
+      "tipo": "calca",
+      "local": "gancho",
+      "v1": 12.0,
+      "v2": 13.1,
+      "reidentificada": true,
+      "confianca": 0.93,
+      "delta_mm": 1.1,
+      "taxa_mm_dia": 0.079,
+      "classificacao": "desgaste_de_uso",
+      "motivo": "crescimento lento (0.079 mm/dia)"
+    },
+    {
+      "id": "P06",
+      "tipo": "camisa",
+      "local": "gola",
+      "v1": 2.2,
+      "v2": 2.4,
+      "reidentificada": true,
+      "confianca": 0.86,
+      "delta_mm": 0.2,
+      "taxa_mm_dia": 0.014,
+      "classificacao": "sem_alteracao",
+      "motivo": "medida estável entre as visitas"
+    },
+    {
+      "id": "P07",
+      "tipo": "lenco",
+      "local": "borda",
+      "v1": 7.5,
+      "v2": 11.8,
+      "reidentificada": true,
+      "confianca": 0.81,
+      "delta_mm": 4.3,
+      "taxa_mm_dia": 0.307,
+      "classificacao": "dano_no_processo",
+      "motivo": "salto de +4.3 mm em 14 dias"
+    },
+    {
+      "id": "P08",
+      "tipo": "toalha",
+      "local": "canto",
+      "v1": 1.0,
+      "v2": 1.2,
+      "reidentificada": true,
+      "confianca": 0.9,
+      "delta_mm": 0.2,
+      "taxa_mm_dia": 0.014,
+      "classificacao": "sem_alteracao",
+      "motivo": "medida estável entre as visitas"
+    },
+    {
+      "id": "P09",
+      "tipo": "camisa",
+      "local": "costas",
+      "v1": 4.0,
+      "v2": null,
+      "reidentificada": false,
+      "confianca": 0.41,
+      "delta_mm": null,
+      "taxa_mm_dia": null,
+      "classificacao": "nao_comparavel",
+      "motivo": "a peça não foi reidentificada entre as visitas: sem par, não há como comparar"
+    }
+  ]
+}

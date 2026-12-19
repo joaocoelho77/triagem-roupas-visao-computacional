@@ -1,0 +1,24 @@
+Critério 7 — leitura de rede e de marketing
+data: 2026-12-02T20:46:40-03:00
+python: Python 3.13.18  (python3)
+nice: -n 19  |  PYTHONDONTWRITEBYTECODE=1
+dados: SIMULADOS (rol 1001 fictício, cliente pseudônimo CLI-A)
+-------------------------------------------------------------
+== grafo_bipartido.py
+   exit code = 0   (log: evidencias/grafo_bipartido.log)
+== grafo_temporal.py
+   exit code = 0   (log: evidencias/grafo_temporal.log)
+== gerar_figura4.py
+   exit code = 0   (log: evidencias/gerar_figura4.log)
+== verificar_figuras.py
+   exit code = 0   (log: evidencias/verificar_figuras.log)
+-------------------------------------------------------------
+figuras geradas:
+   figuras/fig4_duas_leituras_de_rede.png
+   figuras/fig_emparelhamento_divergencia.png
+   figuras/fig_temporal_avarias.png
+resultados gerados:
+   resultados/grafo_bipartido.json
+   resultados/grafo_temporal.json
+-------------------------------------------------------------
+RESULTADO: 4/4 scripts com exit code 0

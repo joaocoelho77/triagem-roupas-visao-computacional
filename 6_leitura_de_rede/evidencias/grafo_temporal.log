@@ -1,0 +1,50 @@
+==============================================================================
+CRITÉRIO 7 — HISTÓRICO POR PEÇA COMO GRAFO TEMPORAL
+dados simulados — cliente pseudônimo CLI-A, rol 1001 (fictício)
+cliente=CLI-A (pseudônimo)  rol=1001  visitas: 2026-10-02 e 2026-10-16 (14 dias)
+limiar de salto=2.0 mm  limiar de estabilidade=0.5 mm  taxa de referência=0.25 mm/dia
+==============================================================================
+
+grafo: 37 vértices e 44 arestas
+  vértices por tipo: avaria=16, cliente=1, peca=18, rol=2
+  arestas por tipo:  avaria=16, contem=18, mesma_peca=8, visita=2
+
+A MESMA AVARIA EM DUAS DATAS
+peça  local             1ª visita  2ª visita       Δ   mm/dia  classificação
+------------------------------------------------------------------------------
+P01   manga esquerda       8.0 mm     9.2 mm    +1.2    0.086  desgaste de uso
+P02   barra                5.5 mm     5.6 mm    +0.1    0.007  sem alteração
+P03   joelho direito       3.0 mm     6.4 mm    +3.4    0.243  dano no processo
+P04   canto                0.0 mm     4.5 mm    +4.5    0.321  dano no processo
+P05   gancho              12.0 mm    13.1 mm    +1.1    0.079  desgaste de uso
+P06   gola                 2.2 mm     2.4 mm    +0.2    0.014  sem alteração
+P07   borda                7.5 mm    11.8 mm    +4.3    0.307  dano no processo
+P08   canto                1.0 mm     1.2 mm    +0.2    0.014  sem alteração
+P09   costas               4.0 mm          —       —        —  não comparável
+------------------------------------------------------------------------------
+  dano no processo     3
+  desgaste de uso      2
+  sem alteração        3
+  não comparável       1
+
+  P01: desgaste de uso — crescimento lento (0.086 mm/dia)
+  P02: sem alteração — medida estável entre as visitas
+  P03: dano no processo — salto de +3.4 mm em 14 dias
+  P04: dano no processo — avaria que não existia na 1ª visita
+  P05: desgaste de uso — crescimento lento (0.079 mm/dia)
+  P06: sem alteração — medida estável entre as visitas
+  P07: dano no processo — salto de +4.3 mm em 14 dias
+  P08: sem alteração — medida estável entre as visitas
+  P09: não comparável — a peça não foi reidentificada entre as visitas: sem par, não há como comparar
+
+------------------------------------------------------------------------------
+Leitura: o grafo temporal separa o que a foto de um dia só não separa.
+A avaria que salta (ou nasce) entre as visitas aponta para o processo;
+a que cresce devagar aponta para o uso. A peça não reidentificada (P09)
+fica fora da comparação — é uma limitação declarada, não um acerto.
+Limiar SIMULADO: precisa ser calibrado no conjunto próprio. Nenhuma meta
+é declarada atingida.
+
+autoverificação: OK (contagens por classe batem com o esperado)
+figura gravada: CFTV_Lavanderia_entrega_final/6_leitura_de_rede/figuras/fig_temporal_avarias.png
+resultado gravado: CFTV_Lavanderia_entrega_final/6_leitura_de_rede/resultados/grafo_temporal.json

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+bases/
+modelos/
+conjunto_proprio/**/*.mp4
+conjunto_publico/
+*.zip
+2_codigo/kit/

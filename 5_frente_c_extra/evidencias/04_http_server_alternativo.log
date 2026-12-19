@@ -1,0 +1,22 @@
+$ cd ExecucaoTotal/frente_c
+$ nice -n 19 ../.venv/bin/python app.py --servidor --porta 8898 &
+PID_HTTP=119369
+$ curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8898/
+HTTP_CODE_GET=200
+$ curl -s -X POST -d 'ok_9001-P01=on&lido_9001-P01=9001-P01&ok_9001-P03=on&lido_9001-P03=9001-P03&operador=OP-02' http://127.0.0.1:8898/conferir   # falta 9001-P02
+HTTP_CODE_POST=200
+VEREDITO_NA_PAGINA=FECHAMENTO BLOQUEADO (RF11)
+OCORRENCIA=peca_sem_par: 9001-P02 esta na entrada e nao foi conferida
+$ curl -s http://127.0.0.1:8898/saida.json | head -c 200
+{
+  "versao_contrato": "1.0.0",
+  "rol": {
+    "codigo": "9001",
+    "data_entrada": "2026-10-30",
+    "data_entrega_prevista": null
+  },
+  "fonte": {
+    "origem": "conjunto_proprio",
+    "video_ceni
+$ kill 119369
+EXIT=0

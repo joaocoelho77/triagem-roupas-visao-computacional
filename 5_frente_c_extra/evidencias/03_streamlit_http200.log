@@ -1,0 +1,14 @@
+$ cd ExecucaoTotal/frente_c
+$ nice -n 19 ../.venv/bin/streamlit run app.py --server.headless true --server.port 8899 &
+PID_STREAMLIT=119334
+$ curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8899/
+HTTP_CODE_GET=200
+$ curl -s http://127.0.0.1:8899/_stcore/health
+HEALTH=ok
+$ curl -s http://127.0.0.1:8899/ | head -c 120
+<!--
+ Copyright (c) Streamlit Inc. (2018-2022) Snowflake Inc. (2022-2026)
+
+ Licensed under the Apache License, Version 2
+$ kill 119334
+EXIT=0

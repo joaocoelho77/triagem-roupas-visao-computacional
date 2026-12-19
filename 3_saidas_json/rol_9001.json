@@ -1,0 +1,351 @@
+{
+  "versao_contrato": "1.0.0",
+  "rol": {
+    "codigo": "9001",
+    "data_entrada": "2026-10-30",
+    "data_entrega_prevista": null
+  },
+  "fonte": {
+    "origem": "conjunto_proprio",
+    "video_cenital": {
+      "arquivo": "rol_9001/cenital.mp4",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "fps": 30.0,
+      "largura_px": 1920,
+      "altura_px": 1080,
+      "inicio_servidor": null
+    },
+    "video_etiqueta": null
+  },
+  "operadores": {
+    "triagem": {
+      "operador": "OP-01",
+      "inicio": "2026-10-30T09:58:55-03:00",
+      "fim": "2026-10-30T09:58:55-03:00"
+    },
+    "embalagem": null
+  },
+  "contagem": {
+    "pecas_detectadas": 3,
+    "pecas_confirmadas": 3,
+    "contagem_declarada": 3,
+    "divergencia": false,
+    "alertas": []
+  },
+  "pecas": [
+    {
+      "id_peca": "9001-P01",
+      "sequencia": 1,
+      "t_entrada_analise_s": 12.4,
+      "t_confirmacao_s": 21.9,
+      "status": "confirmada",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "sem_foto.jpg",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "quadro": 0,
+        "t_s": 12.4,
+        "nitidez": null
+      },
+      "etiqueta": {
+        "legivel": true,
+        "foto": null,
+        "simbolos": [
+          {
+            "categoria": "lavagem",
+            "codigo": "lavagem_40",
+            "confianca": 0.88
+          },
+          {
+            "categoria": "alvejamento",
+            "codigo": "nao_alvejar",
+            "confianca": 0.93
+          }
+        ],
+        "composicao": [
+          {
+            "fibra": "algodao",
+            "percentual": 100
+          }
+        ],
+        "marca": null,
+        "texto_ocr": "100% ALGODAO",
+        "associacao": "etiqueta associada a 9001-P01 na janela de analise (12.4-21.9s)"
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "regras da equipe (a preencher pela Frente B)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "9001-P02",
+      "sequencia": 2,
+      "t_entrada_analise_s": 23.0,
+      "t_confirmacao_s": 41.6,
+      "status": "confirmada",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "sem_foto.jpg",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "quadro": 0,
+        "t_s": 23.0,
+        "nitidez": null
+      },
+      "etiqueta": {
+        "legivel": true,
+        "foto": null,
+        "simbolos": [
+          {
+            "categoria": "lavagem",
+            "codigo": "nao_lavar",
+            "confianca": 0.9
+          },
+          {
+            "categoria": "cuidado_profissional",
+            "codigo": "a_seco_P",
+            "confianca": 0.81
+          }
+        ],
+        "composicao": [
+          {
+            "fibra": "la",
+            "percentual": 70
+          },
+          {
+            "fibra": "seda",
+            "percentual": 30
+          }
+        ],
+        "marca": "MARCA-EXEMPLO",
+        "texto_ocr": "70% LA 30% SEDA",
+        "associacao": "etiqueta associada a 9001-P02 na janela de analise (23.0-41.6s)"
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [
+        {
+          "id_avaria": "9001-P02-A1",
+          "tipo": "mancha",
+          "gesto": {
+            "t_inicio_s": 30.7,
+            "t_fim_s": 31.6,
+            "confianca": 0.0,
+            "raio_px": null
+          },
+          "foto": {
+            "arquivo": "sem_foto.jpg",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "quadro": 0,
+            "t_s": 31.6,
+            "nitidez": null
+          },
+          "medida": null
+        }
+      ],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "regras da equipe (a preencher pela Frente B)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    },
+    {
+      "id_peca": "9001-P03",
+      "sequencia": 3,
+      "t_entrada_analise_s": 43.2,
+      "t_confirmacao_s": 58.0,
+      "status": "confirmada",
+      "tipo": {
+        "classe": "outro",
+        "confianca": 0.0
+      },
+      "foto": {
+        "arquivo": "sem_foto.jpg",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "quadro": 0,
+        "t_s": 43.2,
+        "nitidez": null
+      },
+      "etiqueta": {
+        "legivel": false,
+        "foto": null,
+        "simbolos": [],
+        "composicao": [],
+        "marca": null,
+        "texto_ocr": null,
+        "associacao": null
+      },
+      "material": {
+        "classe": "desconhecido",
+        "fonte": "padrao",
+        "confianca": 0.0
+      },
+      "avarias": [],
+      "valoracao": {
+        "valor_estimado_brl": 0.0,
+        "faixa_brl": [
+          0.0,
+          0.0
+        ],
+        "alto_valor": false,
+        "metodo": "nao estimado (peca sem etiqueta legivel)",
+        "confianca": 0.0
+      },
+      "ordem_separacao": {
+        "instrucoes": [
+          "processo_padrao_conservador",
+          "agua_fria",
+          "nao_alvejar",
+          "nao_secar_em_maquina"
+        ],
+        "justificativa": "sem etiqueta legivel: processo padrao conservador (RF7)"
+      }
+    }
+  ],
+  "valoracao_rol": {
+    "exposicao_total_brl": 0.0,
+    "pecas_alto_valor": 0,
+    "limiar_alto_valor_brl": 1000.0
+  },
+  "conferencia_embalagem": null,
+  "eventos": [
+    {
+      "seq": 0,
+      "tipo": "abertura_rol",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": null,
+      "sha256_payload": "4abc58d4a5a2dd27621644f07ad1477e597006401d7d0dc521878e3d6228251b",
+      "sha256_anterior": null
+    },
+    {
+      "seq": 1,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "9001-P01",
+      "sha256_payload": "040e5761fc6b77bf22c2f5d987f5ca5eaa4c936176d581bca4b72ba384388d1a",
+      "sha256_anterior": "0382510713b1b671b8761f2b29386c2259a486c4acbfcc6da16219d68d8864aa"
+    },
+    {
+      "seq": 2,
+      "tipo": "peca_confirmada",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "9001-P01",
+      "sha256_payload": "6201fec272bdb39a1588f33dc78aab726ea939e81858174a35e1ff046323c392",
+      "sha256_anterior": "57e827a030304c49e01551edfb182c6f985e39b363f59802acf90355ad25687b"
+    },
+    {
+      "seq": 3,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "9001-P02",
+      "sha256_payload": "6eba1a23bb4600a372ab54b7758787bae9878355b356948c49bdd680398facb9",
+      "sha256_anterior": "a062f67a3877d2c7917bcae7d9d5155600dd5423d20e53c77f377ceecdc72849"
+    },
+    {
+      "seq": 4,
+      "tipo": "avaria_registrada",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "9001-P02",
+      "sha256_payload": "e7f324f283b9d697d8558a0cc21f9449a8009168eb8e33ea1ee68b76a68c8310",
+      "sha256_anterior": "e68abc27501b91f9b90f59b7250906b784c9d349ce1e986247112191f5d06771"
+    },
+    {
+      "seq": 5,
+      "tipo": "peca_confirmada",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "9001-P02",
+      "sha256_payload": "89b13b46ad39d7d0934e2eae35e86a184f4e0e61048a6f01f278e625c445885b",
+      "sha256_anterior": "3ce87c776e0fab54c0aad566d31dd8ee23581f48e6a96098a764addf36099fa0"
+    },
+    {
+      "seq": 6,
+      "tipo": "peca_capturada",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "9001-P03",
+      "sha256_payload": "0cf252a0ca221c27fc39605451b359b41b6acfdf98546c77313edfb433d1847a",
+      "sha256_anterior": "145c4458997f82b646eff8c0573a5bafc55bb6dbd31c4d7fe87183d700534143"
+    },
+    {
+      "seq": 7,
+      "tipo": "peca_confirmada",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": "9001-P03",
+      "sha256_payload": "c4a2304c1d90161bcf460f6b7f0c1ced593b07b461e89c97d957f13cfac7fabf",
+      "sha256_anterior": "5c62a0fbbe5dda3039ed87189abd62e282b775753eab3994239857d0132247bc"
+    },
+    {
+      "seq": 8,
+      "tipo": "fechamento_triagem",
+      "t_servidor": "2026-10-30T09:58:55-03:00",
+      "operador": "OP-01",
+      "id_peca": null,
+      "sha256_payload": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "sha256_anterior": "34241d19c48793e45978d14b65e798192a83069f0cd2b6cf7c6e2eb955995fd0"
+    }
+  ],
+  "execucao": {
+    "modulo_versao": "equipe-2026.2 0.1.0",
+    "inferencia_local": true,
+    "dispositivo": "CPU local (declarar o hardware no relatorio)",
+    "latencia_ms_por_peca": {
+      "mediana": 0.0,
+      "p95": 0.1,
+      "max": 0.1
+    }
+  },
+  "integridade": {
+    "gerado_em": "2026-10-30T09:58:55-03:00",
+    "sha256_documento": "b5d8c88cc5cf5cd2cc81144dee3f507b953ad2f54f8b64b3255466aa491c705c"
+  }
+}
