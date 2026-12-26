@@ -21,7 +21,7 @@
 | # | Nome | Papel no projeto |
 |---|---|---|
 | 1 | Beatriz Inoue  | Problema, proposta e comunicação |
-| 2 | Maria Gabriela Ferreira | Dados, privacidade, testes e medida em milímetros |
+| 2 | [Maria Gabriela Ferreira](https://github.com/mgabrieladumont) | Dados, privacidade, testes e medida em milímetros |
 | 3 | Giovanna Freitas da Silva  | Módulo da Frente A, contrato, integração e redes |
 | 4 | João Pedro Coelho | O que faltou em relação ao PDF, validação nos vídeos de dobra e métricas |
 

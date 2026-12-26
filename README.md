@@ -2,7 +2,7 @@
 
 Triagem de roupas por visão computacional a partir da câmera cenital (de cima) da bancada de uma lavanderia. Projeto Integrado *Redes Sociais e Marketing* (CDIA, PUC-SP, 2026.2), Frente A, com a lavanderia parceira como proponente.
 
-**Equipe:** Beatriz Inoue · Maria Gabriela Ferreira · [Giovanna Freitas da Silva](https://github.com/gigimananas) · João Pedro Coelho
+**Equipe:** Beatriz Inoue · [Maria Gabriela Ferreira](https://github.com/mgabrieladumont) · [Giovanna Freitas da Silva](https://github.com/gigimananas) · João Pedro Coelho
 **Professor:** Prof. Dr. Rooney R. A. Coelho
 
 ## O que faz
